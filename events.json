@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02",
-  "windowEnd": "2027-12-02",
+  "generatedAt": "2027-01-01",
+  "windowEnd": "2028-01-01",
   "events": [
     {
       "id": "january-furniture-show",
@@ -14,23 +14,23 @@
       "sector": "Furniture",
       "desc": "Contemporary furniture, innovative design concepts and homewares to suit all retailer and customer styles. They will be able to discover everything from beds, to cabinets, to home décor and accessories from leading suppliers all in one place. Source from over 500 furniture, retail and interior brands. Over 20,000 buyers and 50,000 products on display.",
       "source": "Original Trade Events tracker (2026_UK_Consumer_Retail_Handover.xlsx) — permanent baseline, do not drop without explicit status change",
-      "link": "https://thefurnitureshows.com/january-furniture-show",
+      "link": "https://thefurnitureshows.com/",
       "scores": {
-        "buyer": 28,
-        "decision": 22,
-        "network": 16,
+        "buyer": 30,
+        "decision": 24,
+        "network": 17,
         "intel": 13,
-        "ei": 9
+        "ei": 10
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "reasons": [
-        "The UK's largest Q1 furniture buying event connecting over 20,000 retail buyers",
-        "High density of commercial directors, heads of buying, and major retail chains",
-        "Key commercial exposure for Irish furniture, bedding, and interior exporters"
+        "Largest furniture trade event in the UK with over 20,000 professional visitors",
+        "Unrivalled buyer presence spanning major retail chains and buying groups",
+        "Critical launchpad for Irish exporters seeking UK scale distribution"
       ],
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "toy-fair",
@@ -59,7 +59,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "spring-fair-pure-london",
@@ -91,7 +91,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (fixed a naming-key mismatch during baseline rebuild)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "packaging-innovations-empack",
@@ -120,7 +120,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "ideal-home-show",
@@ -149,7 +149,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-beds",
@@ -178,7 +178,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-flooring",
@@ -209,7 +209,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "tweakments-live",
@@ -239,7 +239,7 @@
         "Health & Beauty (Wellness) relevance, but consumer-expert format rather than a buyer floor"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-gift-edit",
@@ -269,7 +269,7 @@
         "Confirmed dates published directly by AIS"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "museums-and-heritage",
@@ -301,7 +301,7 @@
         "Kept only for reference — very unlikely to be worth active pursuit"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "regional-growth-summit",
@@ -332,7 +332,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-kidswear",
@@ -364,7 +364,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "manchester-furniture-show",
@@ -393,7 +393,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-menswear",
@@ -425,7 +425,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-woman",
@@ -456,7 +456,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "scoop",
@@ -487,7 +487,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "spa-peeps-elevate-aesthetics",
@@ -519,7 +519,7 @@
         "Core Health & Beauty (medical aesthetics) fit"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "spa-peeps-elevate-lifestyle",
@@ -551,7 +551,7 @@
         "Same organiser as other Spa Peeps editions already tracked"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-intimate-apparel",
@@ -580,7 +580,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "spa-peeps-elevate-spa-mexico",
@@ -614,7 +614,7 @@
         "NOTE: this date is already in the past relative to a rolling 12-month window - generate.js own date-window filter should exclude it from the live calendar even though it stays in this baseline file"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-furniture",
@@ -646,7 +646,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "jewellery-show",
@@ -677,7 +677,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "autumn-fair",
@@ -709,7 +709,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-home",
@@ -738,7 +738,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "glee",
@@ -769,7 +769,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "packaging-week",
@@ -800,7 +800,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "organic-food",
@@ -832,7 +832,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "pet-show-live",
@@ -864,7 +864,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "bed-show",
@@ -897,7 +897,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "pats",
@@ -930,7 +930,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "hotel-expo",
@@ -961,7 +961,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "print-show",
@@ -992,7 +992,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "salon-international",
@@ -1021,7 +1021,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "professional-beauty-london",
@@ -1052,7 +1052,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "brand-licensing-europe",
@@ -1081,7 +1081,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "outdoor-living-wellness",
@@ -1112,7 +1112,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "autumn-furniture-show",
@@ -1143,7 +1143,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "pharmacy-show",
@@ -1174,7 +1174,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "futurescape",
@@ -1203,7 +1203,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-sports-leisure",
@@ -1234,7 +1234,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "scs-formulate",
@@ -1267,7 +1267,7 @@
         "Score ported directly from the verified Opportunity Radar calendar (same event, cross-checked earlier)"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "theindustry-summit",
@@ -1296,7 +1296,7 @@
       ],
       "link": "https://www.theindustry.fashion/summit/about-the-summit/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "fashion-awards-bfc",
@@ -1325,7 +1325,7 @@
       ],
       "link": "https://fashionawards.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "drapers-awards",
@@ -1354,7 +1354,7 @@
       ],
       "link": "https://awards.drapersonline.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "lfw-sept",
@@ -1383,7 +1383,7 @@
       ],
       "link": "https://londonfashionweek.co.uk/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "london-design-festival",
@@ -1411,7 +1411,7 @@
         "Promoted from the manually-researched calendar into the permanent baseline"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "beauty-trends-conf",
@@ -1439,7 +1439,7 @@
         "Promoted from the manually-researched calendar into the permanent baseline"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "top-drawer",
@@ -1468,7 +1468,7 @@
       ],
       "link": "https://www.topdrawer.co.uk/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "spa-peeps-dubai",
@@ -1497,7 +1497,7 @@
       ],
       "link": "https://www.thespapeeps.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "cew-meetup",
@@ -1526,7 +1526,7 @@
       ],
       "link": "https://cewuk.co.uk/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "beauty-bulb-live",
@@ -1555,7 +1555,7 @@
       ],
       "link": "https://beautybulb.co.uk/beauty-bulb-live/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "cew-achiever-awards",
@@ -1584,7 +1584,7 @@
       ],
       "link": "https://cewuk.co.uk/awards/awards/achiever-awards/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "harrogate-christmas-gift",
@@ -1596,25 +1596,25 @@
       "location": "Harrogate Convention Centre",
       "category": "Trade Show",
       "sector": "Gift, Christmas & Seasonal",
-      "desc": "Harrogate Christmas & Gift is the UK's leading trade exhibition for Christmas, seasonal decorations, festive items, and allied home products. It attracts volume buyers, garden centres, department stores, and independent retailers looking to place order for peak seasonal trading.",
+      "desc": "Harrogate Christmas & Gift is the UK's leading trade exhibition for festive products, seasonal home decor, and general giftware. It attracts buyers from garden centres, department stores, and independent gift retailers sourcing for the upcoming Christmas season.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
-        "buyer": 25,
-        "decision": 18,
-        "network": 15,
-        "intel": 10,
-        "ei": 8
+        "buyer": 26,
+        "decision": 20,
+        "network": 16,
+        "intel": 11,
+        "ei": 7
       },
       "classification": "strategic",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "reasons": [
-        "Dominant buying show for seasonal homeware, festive decor, and garden centre buyers",
-        "High buyer purchasing intent with orders written directly on the show floor",
-        "Key market entry point for Irish manufacturers in seasonal gifting and decorative products"
+        "Primary ordering venue for UK garden centres and seasonal homeware retailers",
+        "Strong presence of high-volume seasonal buying teams",
+        "Good commercial entry point for decorative and gift tableware"
       ],
-      "link": "https://www.harrogatefair.com",
-      "detected": "2026-12-02"
+      "link": "https://www.harrogatefair.com/",
+      "detected": "2027-01-01"
     },
     {
       "id": "scotlands-trade-fair-spring",
@@ -1629,22 +1629,22 @@
       "desc": "Scotland's biggest and only retail buying event, spanning Home & Living, Gift, Fashion & Accessories, Textiles and Craft, run alongside the Speciality Food & Drink Show. The 2027 edition consolidates what was previously a separate Autumn show into one larger Spring event.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
-        "buyer": 28,
-        "decision": 22,
-        "network": 17,
-        "intel": 12,
+        "buyer": 27,
+        "decision": 20,
+        "network": 16,
+        "intel": 11,
         "ei": 9
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "reasons": [
-        "Unmissable regional flagship trade show for consumer gift, homeware, and fashion buyers",
-        "High concentration of independent retail store owners and commercial buyers",
-        "Co-located with Speciality Food & Drink Show expanding overall buyer reach"
+        "Core regional wholesale trade show attracting major Scottish and Northern UK retail buyers",
+        "High concentration of independent retail decision-makers and department store buyers",
+        "Directly aligns with Enterprise Ireland client capabilities in gift, home, and craft sectors"
       ],
       "link": "https://www.scotlandstradefairs.com",
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "longevity-med-summit",
@@ -1672,7 +1672,7 @@
         "Promoted from the manually-researched calendar into the permanent baseline"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "longevity-show",
@@ -1701,7 +1701,7 @@
       ],
       "link": "https://longevityshow.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "lfw-feb",
@@ -1713,25 +1713,25 @@
       "location": "Venues across London",
       "category": "Trade Show",
       "sector": "Fashion — Womenswear, Menswear, Accessories",
-      "desc": "Organised by the British Fashion Council, London Fashion Week showcases Autumn/Winter 2027/28 runway collections and digital presentations. It convenes international media, luxury retail buyers, brand executives, and creative directors.",
+      "desc": "The British Fashion Council's flagship showcase presents Autumn/Winter 2027 designer collections through catwalk shows, presentations, and BFC Showrooms for international press and commercial buyers.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
-        "buyer": 22,
-        "decision": 24,
+        "buyer": 24,
+        "decision": 23,
         "network": 18,
-        "intel": 14,
-        "ei": 8
+        "intel": 15,
+        "ei": 9
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Brand Discovery",
       "reasons": [
-        "Flagship global event bringing high-level luxury buyers and press to London",
-        "High concentration of fashion CEOs, creative directors, and senior retail executives",
-        "Unrivalled market trend positioning and brand discovery for premium Irish fashion labels"
+        "Global media exposure and direct engagement with top-tier international fashion buyers",
+        "Offers access to BFC Showrooms and City Wide Celebration networking opportunities",
+        "Essential intelligence benchmark for luxury trend forecasting and British design direction"
       ],
-      "link": "https://londonfashionweek.co.uk",
-      "detected": "2026-12-02"
+      "link": "https://www.britishfashioncouncil.co.uk",
+      "detected": "2027-01-01"
     },
     {
       "id": "indx-intimate-kids-feb",
@@ -1759,7 +1759,7 @@
         "Promoted from the manually-researched calendar into the permanent baseline"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "cew-beauty-awards-demo",
@@ -1771,25 +1771,25 @@
       "location": "Business Design Centre, London",
       "category": "Event",
       "sector": "Beauty",
-      "desc": "A key three-hour showcase event where beauty brands demonstrate candidate products directly to hundreds of CEW members, retail buyers, journalists, and beauty industry influencers ahead of the CEW Beauty Awards voting.",
+      "desc": "An exclusive three-hour hands-on product demonstration event organised by Cosmetic Executive Women UK. Over 800 beauty industry insiders, retail buyers, journalists, and experts test candidate products ahead of voting for the annual CEW Beauty Awards.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
         "buyer": 22,
-        "decision": 22,
+        "decision": 24,
         "network": 18,
-        "intel": 11,
+        "intel": 12,
         "ei": 9
       },
       "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
+      "primaryBenefit": "Decision Maker Access",
       "reasons": [
-        "Concentrated access to retail beauty buyers and high-profile industry experts",
-        "Direct product presentation platform to drive UK retailer listing interest",
-        "High relevance for Irish beauty brands building UK brand authority"
+        "High-density concentration of top UK retail buying teams, senior beauty journalists, and beauty brand executives",
+        "Provides direct product testing access to influential decision-makers across major UK retail chains",
+        "Key springboard for Irish beauty brands seeking prestige validation and UK media exposure"
       ],
-      "link": "https://cewuk.co.uk/event/the-2027-cew-beauty-awards-product-demonstration-event/",
-      "detected": "2026-12-02"
+      "link": "https://cewuk.co.uk",
+      "detected": "2027-01-01"
     },
     {
       "id": "clerkenwell-design-week",
@@ -1818,7 +1818,7 @@
       ],
       "link": "https://www.clerkenwelldesignweek.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "gift-of-the-year",
@@ -1846,7 +1846,7 @@
         "Promoted from the manually-researched calendar into the permanent baseline"
       ],
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "exclusively-housewares",
@@ -1858,25 +1858,24 @@
       "location": "Business Design Centre, London",
       "category": "Trade Show",
       "sector": "Homeware",
-      "desc": "Owned and organized by BHETA, Exclusively Housewares brings together 150 top brands in housewares, cookware, tableware, and small appliances. The show caters specifically to retail buyers, e-commerce managers, press, and influencers.",
+      "desc": "BHETA's flagship housewares show — 150 leading suppliers, trend talks and trend tours, drawing a strong UK buyer audience.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
-        "buyer": 29,
-        "decision": 23,
-        "network": 17,
-        "intel": 13,
+        "buyer": 20,
+        "decision": 14,
+        "network": 13,
+        "intel": 10,
         "ei": 9
       },
-      "classification": "anchor",
+      "classification": "strategic",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "reasons": [
-        "The premier UK buying event for housewares, tableware, and kitchen gifting",
-        "High concentration of retail buyers, department store specifiers, and key press contacts",
-        "Core flagship event organised by BHETA with curated, high-intent buyer attendance"
+        "Promoted from the manually-researched calendar into the permanent baseline"
       ],
-      "link": "https://www.exclusivelyshows.co.uk",
-      "detected": "2026-12-02"
+      "link": "https://www.businessdesigncentre.co.uk/event/exclusively-housewares-2027/",
+      "notReconfirmedThisRun": true,
+      "detected": "2027-01-01"
     },
     {
       "id": "harrogate-home-gift",
@@ -1888,11 +1887,11 @@
       "location": "Harrogate Convention Centre",
       "category": "Trade Show",
       "sector": "Home, Gift, Fashion",
-      "desc": "Home & Gift is the UK's leading summer retail trade show, gathering over 500 brands and 6,000 buyers at Harrogate Convention Centre and outdoor marquees. It serves as a major buying checkpoint for Autumn/Winter inventory.",
+      "desc": "The UK's main summer buying event, bringing together over 500 exhibiting brands and 6,000 retail buyers across home, gift, and lifestyle categories. Taking place across the Harrogate Convention Centre and Majestic Hotel grounds, it focuses on Autumn/Winter sourcing and networking.",
       "source": "Verified via live web search during Opportunity Radar build — added to permanent baseline so it no longer depends on Gemini re-finding it fresh every month",
       "scores": {
-        "buyer": 28,
-        "decision": 22,
+        "buyer": 29,
+        "decision": 21,
         "network": 18,
         "intel": 12,
         "ei": 9
@@ -1901,12 +1900,12 @@
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "reasons": [
-        "The UK's largest summer buying festival for independent retailers and department stores",
-        "Relaxed social atmosphere enabling high-quality networking and buyer engagement",
-        "Critical timing for securing Autumn/Winter retail listings and Christmas orders"
+        "Core summer ordering fair for UK gift and homeware retailers",
+        "High density of independent shop owners and department store buying teams",
+        "Relaxed festival layout facilitates high-quality commercial networking"
       ],
-      "link": "https://homeandgift.co.uk",
-      "detected": "2026-12-02"
+      "link": "https://homeandgift.co.uk/",
+      "detected": "2027-01-01"
     },
     {
       "id": "drapers-footwear-awards",
@@ -1935,7 +1934,7 @@
       ],
       "link": "https://footwearawards.drapersonline.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "focus-on-design",
@@ -1968,7 +1967,7 @@
       ],
       "link": "https://www.dcch.co.uk/focus/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "health-optimisation-summit",
@@ -2002,7 +2001,7 @@
       ],
       "link": "https://uk.healthoptimisation.com/",
       "notReconfirmedThisRun": true,
-      "detected": "2026-12-02"
+      "detected": "2027-01-01"
     },
     {
       "id": "top-drawer-ss27",
@@ -2010,15 +2009,15 @@
       "name": "Top Drawer S/S27",
       "dateStart": "2027-01-10",
       "dateEnd": "2027-01-12",
-      "location": "Olympia London, Kensington, London",
+      "location": "Olympia London",
       "category": "Trade Show",
-      "sector": "Fashion accessories, footwear, jewellery, and lifestyle retail",
-      "desc": "Top Drawer S/S27 features over 550 curated brands across fashion accessories, jewellery, and retail lifestyle sectors. The show provides a major sourcing hub for UK independent retailers and department store buying teams seeking fresh seasonal collections.",
+      "sector": "Fashion accessories, jewellery, footwear, womenswear, lifestyle gifts",
+      "desc": "Top Drawer S/S27 is the UK capital's flagship design-led retail trade show held at Olympia London. It brings together over 550 curated lifestyle brands showcasing new spring/summer collections across home, gift, and fashion accessories to independent and department store retail buyers.",
       "scores": {
         "buyer": 28,
         "decision": 22,
-        "network": 17,
-        "intel": 14,
+        "network": 16,
+        "intel": 13,
         "ei": 9
       },
       "classification": "anchor",
@@ -2026,12 +2025,12 @@
       "primaryBenefit": "Buyer Access",
       "source": "Olympia London",
       "reasons": [
-        "Premier design-led trade showcase in London attracting premium buyers from Liberty, Harrods, and John Lewis.",
-        "Strong focus on trend-setting design edits across homeware, tableware, and gifting.",
-        "High strategic value for Irish design-led consumer brands seeking UK boutique distribution."
+        "Flagship S/S order-writing venue for UK design-led retailers",
+        "Attracts key buyers from major department stores and premium independents",
+        "High concentration of retail decision-makers and trend intelligence"
       ],
       "link": "https://www.topdrawer.co.uk",
-      "detected": "2026-12-02",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -2040,331 +2039,453 @@
       "name": "The London Textile Fair Winter 2027",
       "dateStart": "2027-01-12",
       "dateEnd": "2027-01-13",
+      "dateTBC": true,
       "location": "Business Design Centre, Islington, London",
       "category": "Trade Show",
-      "sector": "Fashion fabrics, apparel accessories, print design, and garment manufacturing",
-      "desc": "The UK's premier fashion fabric and textile show, hosting approximately 350 international exhibitors at the Business Design Centre. It attracts key buyers, product developers, and designers from major high-street fashion brands and contract manufacturers.",
+      "sector": "Fashion fabrics, apparel accessories, print studios, vintage archives",
+      "desc": "The UK's largest textile trade exhibition, bringing over 500 exhibitors and major retail high-street buyers together to source fashion fabrics and trim accessories for upcoming collections.",
       "scores": {
-        "buyer": 24,
+        "buyer": 19,
         "decision": 17,
-        "network": 13,
-        "intel": 12,
-        "ei": 9
+        "network": 12,
+        "intel": 13,
+        "ei": 7
       },
-      "classification": "strategic",
-      "confidence": "High",
+      "classification": "niche",
+      "confidence": "Medium",
       "primaryBenefit": "Brand Discovery",
       "source": "Business Design Centre",
       "reasons": [
-        "Key sourcing hub for fashion house designers, garment manufacturers, and retail buyers",
-        "Equalized stand structure ensures clear visibility for international textile mills and print designers",
-        "Provides direct intelligence on UK fabric, print, and material trends for AW27/28"
+        "Direct access to lead fabric buyers and apparel designers from major UK retail chains",
+        "Premier UK destination for raw material sourcing and fabric trend forecasting",
+        "Targeted format tailored for apparel manufacturers and textile designers"
       ],
-      "link": "https://thelondontextilefair.co.uk",
-      "detected": "2026-12-02",
+      "link": "https://www.businessdesigncentre.co.uk/events/the-london-textile-fair-2026/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "indx-woman-aw27",
-      "series": "indx-woman",
-      "name": "INDX Woman AW27",
-      "dateStart": "2027-01-31",
-      "dateEnd": "2027-02-02",
-      "location": "Cranmore Park, Solihull, West Midlands",
+      "id": "source-fashion-jan-2027",
+      "series": "source-fashion",
+      "name": "Source Fashion January 2027",
+      "dateStart": "2027-01-19",
+      "dateEnd": "2027-01-21",
+      "location": "ExCeL London",
       "category": "Trade Show",
-      "sector": "Womenswear, footwear, and fashion accessories for independent retailers",
-      "desc": "Organised by Associated Independent Stores (AIS), INDX Woman is an order-writing retail show featuring over 130 commercial brands across womenswear and footwear. The show specifically targets independent store owners and department store buyers from across the UK and Ireland.",
+      "sector": "Responsible fashion sourcing, textiles, private label manufacturing, apparel, accessories",
+      "desc": "Source Fashion is the UK's premier trade show for responsible fashion sourcing, connecting international manufacturers and UK suppliers directly with fashion retail buyers and product development teams.",
       "scores": {
-        "buyer": 27,
-        "decision": 20,
-        "network": 15,
-        "intel": 10,
+        "buyer": 25,
+        "decision": 18,
+        "network": 14,
+        "intel": 13,
         "ei": 9
       },
       "classification": "strategic",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "Associated Independent Stores (AIS) / INDX Shows",
+      "source": "ExCeL London",
       "reasons": [
-        "Dedicated order-writing show connecting suppliers directly with independent retail buyers",
-        "Strong established presence of Irish and UK retail store decision-makers",
-        "Central West Midlands location offering easy geographic reach for regional UK buyers"
+        "Direct access to UK fashion retail sourcing directors and product management teams.",
+        "Dedicated British Pavilion showcasing UK manufacturing capabilities and small-batch production options.",
+        "High market intelligence value around sustainable sourcing trends, AI adoption, and regulatory compliance."
       ],
-      "link": "https://www.indxshows.co.uk/indx-fashion/womenswear/womenswear",
-      "detected": "2026-12-02",
+      "link": "https://www.source-fashion.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "pure-london-feb-2027",
-      "series": "pure-london",
-      "name": "Pure London 2027 (at Spring Fair)",
+      "id": "fashion-at-spring-fair-2027",
+      "series": "fashion-at-spring-fair",
+      "name": "Fashion at Spring Fair 2027 (inc. Pure London)",
       "dateStart": "2027-02-07",
       "dateEnd": "2027-02-10",
-      "location": "NEC Birmingham, West Midlands",
+      "location": "NEC Birmingham",
       "category": "Trade Show",
-      "sector": "Womenswear, menswear, footwear, fashion accessories, and conscious fashion",
-      "desc": "Co-located with Spring Fair at the NEC Birmingham, Pure London unites womenswear, menswear, footwear, and accessory labels. It acts as one of the UK's largest fashion retail buying hubs for independent boutiques, online platforms, and department stores.",
+      "sector": "Womenswear, footwear, fashion accessories, jewellery, and watches",
+      "desc": "Spring Fair is the UK's cornerstone wholesale trade show for the home, gift, and lifestyle sectors. Spanning eight halls at the NEC Birmingham, it gathers over 1,500 exhibitors and more than 38,000 retail buyers for annual product sourcing and retail contract negotiation.",
       "scores": {
-        "buyer": 28,
-        "decision": 22,
+        "buyer": 26,
+        "decision": 21,
         "network": 16,
         "intel": 12,
+        "ei": 9
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "NEC Birmingham / Hyve Group",
+      "reasons": [
+        "Premier fashion sourcing environment co-located with Spring Fair",
+        "Direct buyer access across boutique fashion, department stores, and online fashion retail",
+        "Strong alignment for Irish apparel and accessory brands entering the UK"
+      ],
+      "link": "https://www.purelondon.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "scoop-international-feb-2027",
+      "series": "scoop-international",
+      "name": "Scoop International February 2027",
+      "dateStart": "2027-02-16",
+      "dateEnd": "2027-02-18",
+      "location": "Olympia London",
+      "category": "Trade Show",
+      "sector": "Premium contemporary womenswear, menswear, footwear, luxury accessories",
+      "desc": "Scoop International is a premier London contemporary fashion trade show featuring over 200 curated premium womenswear, footwear, and accessory labels aimed at boutique and department store buyers.",
+      "scores": {
+        "buyer": 27,
+        "decision": 19,
+        "network": 16,
+        "intel": 10,
         "ei": 9
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "Hyve Group / Spring Fair",
+      "source": "Olympia London / Scoop International",
       "reasons": [
-        "Flagship UK fashion retail trade show co-located with Spring Fair for maximum buyer density",
-        "Extensive footprint of independent stockists, department store buyers, and e-commerce merchants",
-        "Essential launchpad for Irish fashion exporters expanding wholesale channels in the UK market"
+        "Unmissable commercial trade show for premium womenswear and accessory exporters targeting UK boutiques.",
+        "High concentration of independent boutique owners and department store fashion buyers.",
+        "Curated, gallery-style layout designed to facilitate focused commercial meetings and order writing."
       ],
-      "link": "https://www.purelondon.com",
-      "detected": "2026-12-02",
+      "link": "https://www.scoop-international.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "scoop-international-aw27",
-      "series": "scoop-international",
-      "name": "Scoop International (Spring 2027)",
-      "dateStart": "2027-02-16",
-      "dateEnd": "2027-02-18",
-      "location": "Olympia London (Olympia National), London",
-      "category": "Trade Show",
-      "sector": "Premium womenswear, menswear, footwear, and luxury lifestyle accessories",
-      "desc": "A premium boutique fashion trade show showcasing over 200 curated emerging and established contemporary fashion labels. It attracts top-tier fashion buyers from independent luxury boutiques and major UK department stores in the days leading into London Fashion Week.",
-      "scores": {
-        "buyer": 26,
-        "decision": 20,
-        "network": 17,
-        "intel": 11,
-        "ei": 9
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "Olympia London",
-      "reasons": [
-        "Highly curated buyer environment targeting premium boutique stockists and department store teams across the UK",
-        "Staged immediately prior to London Fashion Week for maximum buyer concentration in London",
-        "Strong relevance for Irish premium womenswear and accessories exporters entering high-end retail"
-      ],
-      "link": "https://scoop-international.com",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "drapers-conscious-fashion-summit-2027",
-      "series": "drapers-conscious-fashion-summit",
-      "name": "Drapers Conscious Fashion Summit 2027",
+      "id": "drapers-sustainable-fashion-2027",
+      "series": "drapers-sustainable-fashion",
+      "name": "Drapers Sustainable Fashion Conference 2027",
       "dateStart": "2027-03-10",
       "dateEnd": "2027-03-10",
       "dateTBC": true,
       "location": "Hilton London Bankside, London",
       "category": "Conference",
-      "sector": "Sustainable fashion retail, eco-friendly apparel, ethical sourcing, circular economy",
-      "desc": "Drapers Conscious Fashion Summit convenes senior fashion leaders to explore ethical supply chains, circular business models, and legislative developments. The forum features heads of buying, sustainability directors, and retail founders.",
+      "sector": "Ethical fashion, sustainable sourcing, circular business models, womenswear & menswear retail",
+      "desc": "Annual conference and awards uniting 350+ UK fashion retail leaders and sustainability decision-makers to discuss circular economy models, supply chain transparency, and ESG compliance.",
       "scores": {
-        "buyer": 15,
-        "decision": 22,
-        "network": 16,
+        "buyer": 14,
+        "decision": 24,
+        "network": 17,
         "intel": 15,
-        "ei": 8
+        "ei": 9
       },
       "classification": "strategic",
       "confidence": "Medium",
       "primaryBenefit": "Market Intelligence",
       "source": "Drapers",
       "reasons": [
-        "In-depth market intelligence on UK environmental regulations and retailer sustainability targets",
-        "Direct access to C-suite fashion executives, trading directors, and heads of sourcing",
-        "Highly relevant for Irish fashion exporters offering sustainable materials or circular solutions"
+        "Gathers executive decision-makers, ESG directors, and heads of sourcing from major UK retailers",
+        "Delivers actionable market intelligence on UK environmental regulations and circular design",
+        "High-value networking for Irish brands positioned around ethical and sustainable production"
       ],
-      "link": "https://consciousfashion.drapersonline.com",
-      "detected": "2026-12-02",
+      "link": "https://www.drapersonline.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "stitch-festival-2027",
-      "series": "stitch-festival",
-      "name": "The Stitch Festival 2027",
-      "dateStart": "2027-03-18",
-      "dateEnd": "2027-03-21",
-      "location": "Business Design Centre, Islington, London",
-      "category": "Trade Show",
-      "sector": "Contemporary craft, dressmaking, textiles, independent fashion creators",
-      "desc": "The Stitch Festival at the Business Design Centre hosts over 100 exhibitors showcasing contemporary textiles, craft fashion, and haberdashery. It connects independent fashion makers, textile designers, and boutique craft stockists.",
-      "scores": {
-        "buyer": 14,
-        "decision": 12,
-        "network": 11,
-        "intel": 9,
-        "ei": 6
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "Business Design Centre",
-      "reasons": [
-        "Focused niche audience of independent textile creators and small store owners",
-        "Relevant showcase for Irish woollen mills, craft textile suppliers, and niche accessory brands"
-      ],
-      "link": "https://www.businessdesigncentre.co.uk/events/the-stitch-festival-2027/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "drapers-footwear-summit-awards-2027",
+      "id": "drapers-footwear-awards-2027",
       "series": "drapers-footwear-awards",
       "name": "Drapers Footwear Summit & Awards 2027",
-      "dateStart": "2027-06-10",
-      "dateEnd": "2027-06-10",
-      "dateTBC": true,
-      "location": "London",
+      "dateStart": "2027-07-07",
+      "dateEnd": "2027-07-07",
+      "location": "Grosvenor House, London",
       "category": "Awards",
-      "sector": "Footwear retail executives, shoe designers, footwear brand distributors",
-      "desc": "Combining a executive morning summit with a celebratory awards ceremony, Drapers Footwear Summit & Awards gathers key UK footwear leaders, buyers, and independent stockists to discuss sector challenges and recognize excellence.",
+      "sector": "Footwear retail, shoe design, footwear brands, multiple and independent buyers",
+      "desc": "The premier national awards and summit dedicated to the footwear sector, recognizing outstanding design, retail performance, and sustainability across UK and Irish shoe brands and retailers.",
       "scores": {
         "buyer": 18,
         "decision": 23,
+        "network": 19,
+        "intel": 11,
+        "ei": 9
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Networking",
+      "source": "Drapers",
+      "reasons": [
+        "Unrivalled gathering of senior executives, buying directors, and brand founders in footwear",
+        "Combines high-level leadership summit discussions with prestigious evening networking",
+        "Strong relevance for Irish footwear brands looking to gain UK industry recognition"
+      ],
+      "link": "https://footwearawards.drapersonline.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "fashion-at-autumn-fair-2027",
+      "series": "fashion-at-autumn-fair",
+      "name": "Fashion at Autumn Fair 2027",
+      "dateStart": "2027-09-05",
+      "dateEnd": "2027-09-08",
+      "location": "NEC Birmingham",
+      "category": "Trade Show",
+      "sector": "Womenswear, footwear, fashion accessories, jewellery, occasionwear",
+      "desc": "Autumn Fair is the premier UK golden-quarter wholesale sourcing show, held at the NEC Birmingham. It hosts over 800 suppliers and 13,000 retail buyers seeking high-turnover home decor, textiles, and gift items ahead of peak winter trading.",
+      "scores": {
+        "buyer": 29,
+        "decision": 23,
+        "network": 16,
+        "intel": 13,
+        "ei": 10
+      },
+      "classification": "anchor",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "NEC Birmingham / Hyve Group",
+      "reasons": [
+        "Essential golden quarter restocking event for UK retail buyers",
+        "High buyer density across department stores, multiples, and e-commerce platforms",
+        "Direct access to commercial decision-makers placing final seasonal orders"
+      ],
+      "link": "https://www.autumnfair.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "london-fashion-week-ss28",
+      "series": "london-fashion-week",
+      "name": "London Fashion Week SS28",
+      "dateStart": "2027-09-17",
+      "dateEnd": "2027-09-21",
+      "location": "London (Various Venues)",
+      "category": "Event",
+      "sector": "Designer womenswear, menswear, footwear, luxury fashion accessories",
+      "desc": "The September edition of London Fashion Week showcases Spring/Summer 2028 designer collections, incorporating nationwide City Wide Celebration activations across London and Manchester.",
+      "scores": {
+        "buyer": 24,
+        "decision": 23,
         "network": 18,
-        "intel": 12,
-        "ei": 7
+        "intel": 15,
+        "ei": 9
+      },
+      "classification": "anchor",
+      "confidence": "High",
+      "primaryBenefit": "Brand Discovery",
+      "source": "British Fashion Council",
+      "reasons": [
+        "Unmatched brand exposure and networking with top UK retail buyers and press",
+        "Includes City Wide Celebration expanding retail engagement across London and Manchester",
+        "Critical pulse check on creative design trends and market positioning for high-end fashion"
+      ],
+      "link": "https://www.britishfashioncouncil.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "drapers-inner-circle-summit-2027",
+      "series": "drapers-inner-circle-summit",
+      "name": "Drapers Inner Circle Summit 2027",
+      "dateStart": "2027-10-14",
+      "dateEnd": "2027-10-14",
+      "dateTBC": true,
+      "location": "Ham Yard Hotel, London",
+      "category": "Conference",
+      "sector": "Fashion retail C-suite, CEOs, brand founders, commercial strategy",
+      "desc": "An exclusive, intimate one-day summit gathering 100 CEOs, founders, and managing directors from leading UK fashion retailers to candidly discuss market growth and digital transformation.",
+      "scores": {
+        "buyer": 12,
+        "decision": 25,
+        "network": 20,
+        "intel": 14,
+        "ei": 9
       },
       "classification": "strategic",
       "confidence": "Medium",
       "primaryBenefit": "Decision Maker Access",
       "source": "Drapers",
       "reasons": [
-        "High-density gathering of footwear buying directors, brand managers, and retail leaders",
-        "Strong networking opportunity during the awards luncheon and senior panel sessions",
-        "Targeted market relevance for Irish footwear brands and shoe component suppliers"
+        "Exceptional density of C-suite decision-makers and fashion retail CEOs in an intimate setting",
+        "Chatham House Rule collab sessions foster honest discussions on trading conditions",
+        "Invaluable strategic networking opportunity for Irish exporters engaging top retail leadership"
       ],
-      "link": "https://footwearawards.drapersonline.com",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "drapers-independents-awards-2027",
-      "series": "drapers-independents-awards",
-      "name": "Drapers Independents Awards 2027",
-      "dateStart": "2027-09-16",
-      "dateEnd": "2027-09-16",
-      "dateTBC": true,
-      "location": "London",
-      "category": "Awards",
-      "sector": "Independent fashion retailers, boutique owners, indie womenswear/menswear brands",
-      "desc": "The Drapers Independents Awards recognize top independent fashion retailers, boutique owners, and indie brands across the UK and Ireland. The awards ceremony offers networking with boutique owners and independent buying decision-makers.",
-      "scores": {
-        "buyer": 20,
-        "decision": 23,
-        "network": 19,
-        "intel": 10,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "Medium",
-      "primaryBenefit": "Networking",
-      "source": "Drapers",
-      "reasons": [
-        "Unrivalled networking with independent boutique owners from the UK and Ireland",
-        "High concentration of boutique decision-makers and independent retail founders",
-        "Directly applicable for Irish fashion brands building wholesale relationships with independent stockists"
-      ],
-      "link": "https://independents.drapersonline.com",
-      "detected": "2026-12-02",
+      "link": "https://innercircle.drapersonline.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
       "id": "drapers-awards-2027",
       "series": "drapers-awards",
       "name": "Drapers Awards 2027",
-      "dateStart": "2027-11-18",
-      "dateEnd": "2027-11-18",
+      "dateStart": "2027-11-25",
+      "dateEnd": "2027-11-25",
       "dateTBC": true,
-      "location": "London",
+      "location": "Old Billingsgate, London",
       "category": "Awards",
-      "sector": "Major fashion retail executives, high street brands, department stores, e-tail leaders",
-      "desc": "The flagship annual awards ceremony for the UK fashion retail industry, celebrating top-performing fashion retailers, suppliers, and brands. The black-tie event gathers major retail CEOs, trading directors, and buying heads.",
+      "sector": "UK & Irish fashion retail, multiple & independent retailers, footwear & apparel brands",
+      "desc": "The flagship annual black-tie ceremony celebrating excellence across UK and Irish fashion retail, bringing together over 700 industry leaders, buyers, and brand executives.",
       "scores": {
         "buyer": 18,
         "decision": 25,
         "network": 20,
-        "intel": 11,
+        "intel": 10,
+        "ei": 10
+      },
+      "classification": "anchor",
+      "confidence": "Medium",
+      "primaryBenefit": "Networking",
+      "source": "Drapers",
+      "reasons": [
+        "The most prestigious gathering of fashion retail C-suite executives and senior buyers in the UK",
+        "High networking value across both multiple retail giants and top independent stockists",
+        "Direct participation and recognition platform for Irish fashion exporters in the UK market"
+      ],
+      "link": "https://awards.drapersonline.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "the-fashion-awards-2027",
+      "series": "the-fashion-awards",
+      "name": "The Fashion Awards 2027",
+      "dateStart": "2027-11-29",
+      "dateEnd": "2027-11-29",
+      "dateTBC": true,
+      "location": "Royal Albert Hall, London",
+      "category": "Awards",
+      "sector": "Global luxury fashion, British designer brands, creative directors, executive leaders",
+      "desc": "Organized by the British Fashion Council at the Royal Albert Hall, The Fashion Awards is the UK fashion industry's premier global fundraiser and high-profile celebration of creative leadership.",
+      "scores": {
+        "buyer": 12,
+        "decision": 22,
+        "network": 19,
+        "intel": 10,
         "ei": 8
       },
       "classification": "anchor",
       "confidence": "Medium",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "Drapers",
+      "primaryBenefit": "Networking",
+      "source": "British Fashion Council",
       "reasons": [
-        "Premier annual gala dinner gathering senior C-suite executives from UK fashion retail",
-        "Maximum density of commercial directors, heads of buying, and major retail founders",
-        "Key occasion for Irish fashion exporters to build executive contacts and brand prestige in the UK market"
+        "Flagship fashion event bringing together over 3,000 global fashion leaders, C-suite executives, and buying heads.",
+        "Unrivalled networking density across the UK fashion ecosystem at the Royal Albert Hall.",
+        "High prestige and brand positioning value for Irish exporters engaging with the UK market."
       ],
-      "link": "https://awards.drapersonline.com",
-      "detected": "2026-12-02",
+      "link": "https://www.royalalberthall.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "fashion-at-spring-fair-2027",
-      "series": "fashion-at-spring-fair",
-      "name": "Fashion at Spring Fair 2027 (incorporating Moda)",
-      "dateStart": "2027-02-07",
-      "dateEnd": "2027-02-10",
-      "location": "NEC Birmingham, West Midlands",
-      "category": "Trade Show",
-      "sector": "Womenswear, menswear, footwear, fashion accessories, and jewellery",
-      "desc": "The UK's largest retail wholesale trade show connecting over 1,500 brands with independent boutique owners and department store buyers. Features dedicated Moda clothing and footwear halls alongside the new 'Style Studio' educational trend programme.",
+      "id": "ukft-practical-ai-workshop-2027",
+      "series": "ukft-practical-ai-workshop",
+      "name": "UKFT Workshop: Practical AI for Fashion & Textiles",
+      "dateStart": "2027-02-22",
+      "dateEnd": "2027-02-22",
+      "location": "UKFT Head Office, London",
+      "category": "Conference",
+      "sector": "Fashion brand founders, retail operations directors, supply chain leads, and tech teams",
+      "desc": "Organized by the UK Fashion & Textile Association, this hands-on workshop equips fashion business leaders with actionable methodologies for integrating AI across design, inventory, and retail operations.",
       "scores": {
-        "buyer": 30,
+        "buyer": 5,
+        "decision": 18,
+        "network": 14,
+        "intel": 15,
+        "ei": 8
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "UKFT",
+      "reasons": [
+        "Delivers high-value practical market and technology intelligence specifically tailored for fashion executives.",
+        "Small group setting allows direct interaction and knowledge sharing with UK fashion tech pioneers.",
+        "Strong operational relevance for Irish exporters modernising their supply chain and digital retail capabilities."
+      ],
+      "link": "https://ukft.org",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "gro-retail-2027",
+      "series": "gro-retail",
+      "name": "GRO Retail 2027",
+      "dateStart": "2027-04-15",
+      "dateEnd": "2027-04-15",
+      "location": "Old Billingsgate, London",
+      "category": "Conference",
+      "sector": "Retail property directors, acquisition heads, retail brand decision-makers, and landlords",
+      "desc": "Held at Old Billingsgate, GRO Retail brings together expanding retail brand executives, real estate heads, and landlords to discuss physical store rollouts, pop-ups, and high street growth strategies.",
+      "scores": {
+        "buyer": 10,
         "decision": 24,
+        "network": 17,
+        "intel": 12,
+        "ei": 7
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "Old Billingsgate",
+      "reasons": [
+        "High concentration of retail commercial directors and retail property acquisition heads.",
+        "Crucial event for Irish fashion brands planning physical UK retail expansion or standalone pop-up stores.",
+        "Structured B2B networking environment set within the iconic Old Billingsgate venue."
+      ],
+      "link": "https://groevents.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "walpole-british-luxury-summit-2027",
+      "series": "walpole-british-luxury-summit",
+      "name": "Walpole British Luxury Summit 2027",
+      "dateStart": "2027-04-26",
+      "dateEnd": "2027-04-26",
+      "location": "The Londoner, London",
+      "category": "Conference",
+      "sector": "Luxury fashion C-suite executives, luxury brand founders, trading directors, and sector analysts",
+      "desc": "Walpole's annual flagship conference brings together over 300 C-suite executives and opinion leaders from across the luxury retail sector to explore commercial strategy and changing consumer behaviours.",
+      "scores": {
+        "buyer": 12,
+        "decision": 25,
         "network": 18,
         "intel": 14,
-        "ei": 10
+        "ei": 8
       },
       "classification": "anchor",
       "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "TheIndustry.fashion / NEC Birmingham",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "Walpole",
       "reasons": [
-        "The largest consumer goods and retail buying event in the UK market",
-        "Unmatched access to retail buyers, department store sourcing teams, and online marketplaces",
-        "Essential anchor event for Enterprise Ireland clients launching into the UK retail market"
+        "Unparalleled access to luxury retail CEOs and brand decision-makers (67% attendee CEO ratio).",
+        "Provides high-level intelligence on luxury consumer shifts, international trade, and sustainable retail practices.",
+        "Key networking forum for premium Irish fashion and heritage craft exporters establishing UK luxury partnerships."
       ],
-      "link": "https://www.springfair.com",
-      "detected": "2026-12-02",
+      "link": "https://www.thewalpole.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "source-fashion-january-2027",
-      "series": "source-fashion",
-      "name": "Source Fashion (January 2027)",
-      "dateStart": "2027-01-19",
-      "dateEnd": "2027-01-21",
-      "location": "ExCeL London",
+      "id": "texpremium-june-2027",
+      "series": "texpremium",
+      "name": "TexPremium June 2027",
+      "dateStart": "2027-06-08",
+      "dateEnd": "2027-06-09",
+      "location": "The Truman Brewery, London",
       "category": "Trade Show",
-      "sector": "Sustainable apparel manufacturing, textiles, garment sourcing, and private label fashion",
-      "desc": "Europe's premier responsible fashion sourcing trade show bringing together international manufacturers, fabric suppliers, and retail sourcing executives. The January 2027 edition centers around the 'ReGen Futures' theme focusing on circularity, supply chain regulation, and AI.",
+      "sector": "Luxury fabric sourcing directors, fashion brand designers, textile agents, and apparel manufacturers",
+      "desc": "TexPremium is the UK's dedicated luxury fabric and textile sourcing exhibition at The Truman Brewery, connecting major UK fashion brands with top-tier international mills.",
       "scores": {
         "buyer": 22,
-        "decision": 21,
-        "network": 15,
-        "intel": 14,
+        "decision": 18,
+        "network": 14,
+        "intel": 13,
         "ei": 8
       },
       "classification": "strategic",
       "confidence": "High",
       "primaryBenefit": "Market Intelligence",
-      "source": "Source Fashion / TheIndustry.fashion",
+      "source": "Truman Brewery",
       "reasons": [
-        "High density of UK retail sourcing directors, product developers, and supply chain heads",
-        "Crucial market intelligence on sustainable materials, circularity, and UK/EU trade regulations",
-        "Key platform for Irish fashion brand owners evaluating UK co-manufacturing and fabric sourcing options"
+        "Focused B2B platform for sourcing high-end textiles, technical fabrics, and premium apparel components.",
+        "Attracts senior sourcing teams and head designers from established UK fashion houses.",
+        "Hosted in East London's Truman Brewery with uniform stand formats encouraging direct supplier interaction."
       ],
-      "link": "https://www.source-fashion.com",
-      "detected": "2026-12-02",
+      "link": "https://texpremium.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -2375,56 +2496,88 @@
       "dateEnd": "2027-06-17",
       "location": "The Truman Brewery, London",
       "category": "Event",
-      "sector": "Emerging fashion design talent, womenswear, menswear, and retail talent recruitment",
-      "desc": "The flagship showcase for UK fashion design talent, held annually at The Truman Brewery. Features catwalk shows, university exhibitions, and industry panels attended by retail talent acquisition directors, design heads, and press.",
+      "sector": "Fashion talent scouts, retail design heads, creative directors, and industry mentors",
+      "desc": "Held annually at The Truman Brewery, Graduate Fashion Week showcases emerging design talent from over 90 UK and international universities through catwalks, showrooms, and panel talks.",
       "scores": {
-        "buyer": 10,
-        "decision": 18,
-        "network": 16,
+        "buyer": 8,
+        "decision": 16,
+        "network": 15,
         "intel": 12,
         "ei": 7
       },
-      "classification": "niche",
+      "classification": "monitor",
       "confidence": "High",
       "primaryBenefit": "Brand Discovery",
-      "source": "The Truman Brewery / Graduate Fashion Foundation",
+      "source": "Truman Brewery",
       "reasons": [
-        "Gathers UK creative directors, design heads, and retail talent leaders under one roof",
-        "Provides strategic insight into emerging UK design trends and creative talent pipelines",
-        "Valuable networking venue for growing Irish fashion brands recruiting UK design expertise"
+        "World's largest platform for scouting emerging fashion design talent and creative innovation.",
+        "Attracts UK retail design directors, creative leads, and prominent industry figures.",
+        "Strong trend forecasting and innovation discovery value for fashion retail strategy."
       ],
       "link": "https://www.trumanbrewery.com",
-      "detected": "2026-12-02",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "moda-at-autumn-fair-2027",
-      "series": "moda-at-autumn-fair",
-      "name": "Moda at Autumn Fair 2027",
-      "dateStart": "2027-09-05",
-      "dateEnd": "2027-09-08",
-      "location": "NEC Birmingham, West Midlands",
-      "category": "Trade Show",
-      "sector": "Womenswear, footwear, fashion accessories, and jewellery",
-      "desc": "Autumn Fair is the premier Autumn wholesale trade show for UK retailers, hosting 800+ exhibitors and 13,000 buyers at the NEC Birmingham. Co-located with Glee, it offers extensive sourcing across home interiors, gifting, and outdoor lifestyle.",
+      "id": "theindustry-fashion-summit-2027",
+      "series": "theindustry-fashion-summit",
+      "name": "TheIndustry.fashion Summit 2027",
+      "dateStart": "2027-10-14",
+      "dateEnd": "2027-10-14",
+      "dateTBC": true,
+      "location": "London",
+      "category": "Conference",
+      "sector": "Fashion retail C-level executives, buying directors, ecommerce heads, and brand leaders",
+      "desc": "TheIndustry.fashion Summit is an annual agenda-setting event bringing together 200 senior UK fashion retail executives to debate commercial strategies, retail technology, and industry trends.",
       "scores": {
-        "buyer": 29,
-        "decision": 23,
-        "network": 17,
-        "intel": 13,
+        "buyer": 15,
+        "decision": 24,
+        "network": 18,
+        "intel": 14,
         "ei": 9
       },
       "classification": "anchor",
-      "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "Autumn Fair / NEC Birmingham",
+      "confidence": "Medium",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "TheIndustry.fashion",
       "reasons": [
-        "Key Q3 retail sourcing show for peak season and Christmas retail stock",
-        "Co-located with Glee, broadening access to garden centre buyers and lifestyle retailers",
-        "Major scale and footfall across UK midlands and national retail chains"
+        "High density of UK fashion retail decision-makers, buying heads, and commercial directors.",
+        "Provides strategic intelligence on UK retail resets, tech adoption, and changing consumer habits.",
+        "Intimate format fostering peer-level networking among top fashion executives."
       ],
-      "link": "https://www.autumnfair.com",
-      "detected": "2026-12-02",
+      "link": "https://www.theindustry.fashion",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "walpole-british-luxury-awards-2027",
+      "series": "walpole-british-luxury-awards",
+      "name": "Walpole British Luxury Awards 2027",
+      "dateStart": "2027-11-08",
+      "dateEnd": "2027-11-08",
+      "dateTBC": true,
+      "location": "The Dorchester, London",
+      "category": "Awards",
+      "sector": "Luxury fashion brand executives, retail leadership, creative directors, and luxury media",
+      "desc": "The Walpole British Luxury Awards celebrate excellence across the high-end retail sector, assembling over 350 CEOs, brand leaders, and luxury executives for a black-tie dinner at The Dorchester.",
+      "scores": {
+        "buyer": 10,
+        "decision": 23,
+        "network": 20,
+        "intel": 8,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "Medium",
+      "primaryBenefit": "Networking",
+      "source": "Walpole",
+      "reasons": [
+        "Preeminent networking gala bringing together top UK luxury retail CEOs and decision-makers.",
+        "High visibility and prestige within the UK luxury fashion ecosystem.",
+        "Offers high-level relationship building in an exclusive evening setting."
+      ],
+      "link": "https://www.thewalpole.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -2433,101 +2586,40 @@
       "name": "UKFT Sustainability Conference 2027",
       "dateStart": "2027-11-23",
       "dateEnd": "2027-11-23",
-      "location": "Drapers' Hall, London",
+      "location": "London",
       "category": "Conference",
-      "sector": "Sustainable fashion, textiles, circular business models, and UK retail compliance",
-      "desc": "The UK Fashion & Textile Association's flagship annual conference bringing together over 200 senior fashion retail executives, brand founders, supply chain leaders, and policy makers to focus on circular economy strategy and UK legislative updates.",
+      "sector": "Fashion retail sustainability directors, sourcing heads, textile innovators, and policymakers",
+      "desc": "Organized by UKFT, this invite-only conference convenes key UK fashion brands, retailers, and manufacturers to examine circular economy innovations, regulation, and sustainable supply chains.",
       "scores": {
-        "buyer": 8,
-        "decision": 24,
-        "network": 19,
+        "buyer": 14,
+        "decision": 22,
+        "network": 17,
         "intel": 15,
         "ei": 9
       },
-      "classification": "anchor",
-      "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "UKFT",
-      "reasons": [
-        "Unmatched density of senior UK fashion retail decision-makers, commercial directors, and sustainability leads",
-        "Essential intelligence on UK and EU regulatory compliance, ESG reporting, and textile circularity",
-        "High-value networking environment for Irish exporters positioning sustainable apparel lines in the UK"
-      ],
-      "link": "https://ukft.org/events/ukft-sustainability-conference-2027/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "walpole-british-luxury-awards-2027",
-      "series": "walpole-british-luxury-awards",
-      "name": "Walpole British Luxury Awards 2027",
-      "dateStart": "2027-11-15",
-      "dateEnd": "2027-11-15",
-      "dateTBC": true,
-      "location": "The Dorchester, London",
-      "category": "Awards",
-      "sector": "Luxury womenswear, menswear, high-end accessories, and premium retail",
-      "desc": "Walpole's annual flagship gala dinner celebrating top British luxury brands and executives. Gathers over 350 VIPs, luxury retail CEOs, founders, and brand directors in Mayfair.",
-      "scores": {
-        "buyer": 6,
-        "decision": 25,
-        "network": 20,
-        "intel": 10,
-        "ei": 8
-      },
-      "classification": "anchor",
-      "confidence": "Medium",
-      "primaryBenefit": "Networking",
-      "source": "Walpole",
-      "reasons": [
-        "Unrivalled concentration of C-suite luxury retail executives, brand owners, and high-end buyers",
-        "High-profile gala networking opportunity for Irish luxury fashion and craft heritage brands targeting UK premium channels",
-        "Establishes benchmarks for positioning, heritage marketing, and distribution in the UK luxury sector"
-      ],
-      "link": "https://www.thewalpole.co.uk",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "indx-furniture-jan-2027",
-      "series": "indx-furniture",
-      "name": "INDX Furniture (January 2027)",
-      "dateStart": "2027-01-23",
-      "dateEnd": "2027-01-26",
-      "location": "Cranmore Park, Solihull, West Midlands",
-      "category": "Trade Show",
-      "sector": "Furniture, upholstery, dining & living, outdoor furniture, and home accessories",
-      "desc": "Organised by Associated Independent Stores (AIS), INDX Furniture is an order-writing trade show dedicated to independent furniture retailers and department stores. Day one is exclusive to AIS buying group members, followed by general trade access.",
-      "scores": {
-        "buyer": 26,
-        "decision": 21,
-        "network": 16,
-        "intel": 12,
-        "ei": 8
-      },
       "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "Cranmore Park / AIS search",
+      "primaryBenefit": "Market Intelligence",
+      "source": "UKFT",
       "reasons": [
-        "Direct access to UK independent department store buyers and buying group member businesses.",
-        "Order-writing focused environment tailored specifically to furniture and home accessories.",
-        "Highly practical entry point for Irish furniture and interior product manufacturers."
+        "Targeted gathering of UK fashion brand directors, sustainability heads, and sourcing leads.",
+        "Essential market intelligence on UK circularity regulation, bio-materials, and supply chain compliance.",
+        "High-value post-conference networking session for connecting with UK fashion leaders."
       ],
-      "link": "https://www.indxshows.co.uk/shows/furniture",
-      "detected": "2026-12-02",
+      "link": "https://ukft.org",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
       "id": "indx-home-spring-2027",
       "series": "indx-home",
-      "name": "INDX Home (Spring 2027)",
+      "name": "INDX Home Show 2027 (February)",
       "dateStart": "2027-02-23",
       "dateEnd": "2027-02-24",
-      "location": "Cranmore Park, Solihull, West Midlands",
+      "location": "Cranmore Park, Solihull",
       "category": "Trade Show",
-      "sector": "Soft furnishings, home textiles, cookware, tableware, and home decor",
-      "desc": "Curated by Associated Independent Stores (AIS) at Cranmore Park, INDX Home brings together independent department store buyers and home specialty retailers to source soft furnishings, tableware, and kitchenware in an order-writing setting.",
+      "sector": "Kitchenware, tabletop, soft furnishings, home accessories, and textiles",
+      "desc": "Organised by Associated Independent Stores (AIS) at Cranmore Park, INDX Home offers a buyer-focused showcase curated specifically for independent department stores and stockists. The show brings together over 200 brands covering tableware, kitchenware, soft furnishings, and home accessories.",
       "scores": {
         "buyer": 25,
         "decision": 20,
@@ -2538,14 +2630,14 @@
       "classification": "strategic",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "Cranmore Park / AIS search",
+      "source": "Cranmore Park / Associated Independent Stores (AIS)",
       "reasons": [
-        "Specifically target independent department store buyers in home textiles and tableware.",
-        "Order-writing environment free from consumer noise.",
-        "Direct connection with member stores of the UK's leading independent buying group."
+        "Direct entry point to AIS department stores and independent UK homeware buyers",
+        "Carefully curated edit of commercial brands supported by BHETA",
+        "High buyer attendance from Midlands and broader UK retail networks"
       ],
-      "link": "https://www.indxshows.co.uk",
-      "detected": "2026-12-02",
+      "link": "https://indxshows.co.uk/shows/homeware",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -2556,11 +2648,11 @@
       "dateEnd": "2027-05-13",
       "location": "London",
       "category": "Awards",
-      "sector": "Giftware, homeware products, and gift retail excellence",
-      "desc": "Organised jointly by The Giftware Association and Max Publishing, The Gift Awards combines the Gift of the Year Awards and The Greats Gift Retailer Awards into a black-tie evening event in London attended by 500+ gift and home leaders.",
+      "sector": "Giftware, home accessories, and retail excellence",
+      "desc": "The Gift Awards combines The Giftware Association's Gift of the Year Awards and Max Publishing's The Greats Gift Retailer Awards into a unified black-tie ceremony. Attended by around 500 senior retail executives, buying heads, and leading suppliers, it celebrates product innovation and retail performance.",
       "scores": {
         "buyer": 12,
-        "decision": 22,
+        "decision": 24,
         "network": 20,
         "intel": 10,
         "ei": 8
@@ -2568,255 +2660,74 @@
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Networking",
-      "source": "The Giftware Association search",
+      "source": "The Giftware Association / Max Publishing",
       "reasons": [
-        "The definitive joint awards evening for UK gift product suppliers and gift retailers",
-        "Unmatched networking density with decision-makers, senior buyers, and award-winning retailers",
-        "High prestige and market recognition for participating/winning product lines"
+        "The supreme networking evening for the UK gifting and decorative home sector",
+        "Exceptional concentration of senior retail owners, trading directors, and leading suppliers",
+        "High brand recognition value for winners and shortlisted Irish client entries"
       ],
-      "link": "https://www.thegiftawards.com",
-      "detected": "2026-12-02",
+      "link": "https://www.thegiftawards.com/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "indx-gift-edit-2027",
-      "series": "indx-gift-edit",
-      "name": "INDX Gift Edit 2027",
-      "dateStart": "2027-05-18",
-      "dateEnd": "2027-05-18",
-      "dateTBC": true,
-      "location": "Cranmore Park, Solihull, West Midlands",
+      "id": "indx-furniture-autumn-2027",
+      "series": "indx-furniture",
+      "name": "INDX Furniture Autumn 2027",
+      "dateStart": "2027-08-25",
+      "dateEnd": "2027-08-26",
+      "location": "Cranmore Park, Solihull",
       "category": "Trade Show",
-      "sector": "Giftware, home fragrance, personal accessories, and tabletop gifts",
-      "desc": "INDX Gift Edit is a targeted one-day trade showcase organized by AIS at Cranmore Park, featuring a commercial edit of giftware and home accessories for independent department store and boutique buyers.",
+      "sector": "Upholstered furniture, living, dining, and bedroom furniture",
+      "desc": "Curated by AIS at Cranmore Park Exhibition Centre, INDX Furniture Autumn presents an edit of furniture and upholstery ranges tailored for independent retailers. The show provides a commercial order-writing format focused on autumn launch lines.",
       "scores": {
-        "buyer": 21,
+        "buyer": 22,
         "decision": 18,
         "network": 14,
         "intel": 10,
         "ei": 7
       },
       "classification": "niche",
-      "confidence": "Medium",
+      "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "Cranmore Park / AIS search",
+      "source": "Cranmore Park / Associated Independent Stores (AIS)",
       "reasons": [
-        "Efficient, focused buying event targeted at independent department store gift buyers.",
-        "Low-noise environment ideal for order-writing and direct contact.",
-        "Exact May 2027 date subject to final confirmation by AIS."
+        "Specialised focus on independent furniture stockists and AIS group members",
+        "Favourable order-writing setup without main-stage trade show noise",
+        "Highly targeted audience for Irish furniture manufacturers"
       ],
       "link": "https://www.indxshows.co.uk",
-      "detected": "2026-12-02",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "decorex-2027",
-      "series": "decorex",
-      "name": "Decorex 2027",
-      "dateStart": "2027-10-10",
-      "dateEnd": "2027-10-13",
-      "location": "Olympia London, London",
+      "id": "exclusively-show-2027",
+      "series": "exclusively-show",
+      "name": "Exclusively Show 2027",
+      "dateStart": "2027-06-08",
+      "dateEnd": "2027-06-09",
+      "location": "Business Design Centre, Islington, London",
       "category": "Trade Show",
-      "sector": "Luxury interior design, high-end furniture, bespoke lighting, textiles, and decorative craft",
-      "desc": "Decorex is Europe's premier interior design trade showcase, featuring 280+ luxury brands at Olympia London. It connects high-end furniture, lighting, and textile makers with interior designers, specifiers, and luxury retail buyers.",
+      "sector": "Housewares, tableware, small domestic electricals, and gifts",
+      "desc": "Organised by BHETA, Exclusively Show is the UK's premier trade showcase for housewares, tableware, small appliances, and gifting. Its restricted shell scheme format creates an even playing field for brands pitching directly to UK retail and e-commerce buyers.",
       "scores": {
-        "buyer": 23,
+        "buyer": 28,
         "decision": 22,
-        "network": 17,
-        "intel": 14,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "General search - London",
-      "reasons": [
-        "High concentration of high-end interior designers, specifiers, and luxury boutique buyers.",
-        "Ideal launchpad for high-end, high-margin, and bespoke Irish furniture and textiles.",
-        "Excellent market intelligence on luxury interior design trends and material choices."
-      ],
-      "link": "https://www.decorex.com",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "top-drawer-ss27",
-      "series": "top-drawer",
-      "name": "Top Drawer Spring/Summer 2027",
-      "dateStart": "2027-01-10",
-      "dateEnd": "2027-01-12",
-      "location": "Olympia London, London",
-      "category": "Trade Show",
-      "sector": "Design-led Homeware, Gift & Accessories",
-      "desc": "Top Drawer is London's premier curated trade exhibition for contemporary, design-led retail across home, gift, stationery, and lifestyle sectors. It brings together over 550 brands with boutique department store buyers, concept stores, and independent retailers.",
-      "scores": {
-        "buyer": 26,
-        "decision": 20,
-        "network": 16,
-        "intel": 12,
+        "network": 18,
+        "intel": 13,
         "ei": 9
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "General Trade Search",
+      "source": "Business Design Centre (Islington) / BHETA",
       "reasons": [
-        "Flagship curated sourcing show for London and South East boutique retail buyers",
-        "High concentration of independent retail store owners and retail decision-makers",
-        "Strong platform for Irish design-led homeware and gift brands"
+        "Flagship UK housewares trade show owned and organised by BHETA",
+        "Strictly restricted to verified trade buyers and retail decision-makers",
+        "Features Trend Showcase by Scarlet Opus for key seasonal market intelligence"
       ],
-      "link": "https://www.topdrawer.co.uk",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "surface-design-show-2027",
-      "series": "surface-design-show",
-      "name": "Surface Design Show 2027",
-      "dateStart": "2027-02-02",
-      "dateEnd": "2027-02-04",
-      "location": "Business Design Centre, London",
-      "category": "Trade Show",
-      "sector": "Architectural Surfaces, Materials & Interior Design",
-      "desc": "Surface Design Show focuses on material innovation and surface solutions for architects, interior designers, and specifiers. It features over 150 exhibitors showcasing wallcoverings, natural stone, decorative finishes, and sustainable architectural materials.",
-      "scores": {
-        "buyer": 18,
-        "decision": 19,
-        "network": 15,
-        "intel": 14,
-        "ei": 7
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Market Intelligence",
-      "source": "Business Design Centre",
-      "reasons": [
-        "Targeted specification event for architects, interior design practices, and contract specifiers",
-        "Strong focus on trend intelligence, material sustainability, and surface innovation",
-        "Relevant for niche Irish surface, tile, and decorative material suppliers"
-      ],
-      "link": "https://www.surfacedesignshow.com",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "workspace-design-show-2027",
-      "series": "workspace-design-show",
-      "name": "Workspace Design Show 2027",
-      "dateStart": "2027-02-24",
-      "dateEnd": "2027-02-25",
-      "location": "Business Design Centre, London",
-      "category": "Trade Show",
-      "sector": "Commercial Furniture, Workspace Interiors & Design",
-      "desc": "Workspace Design Show connects commercial architects, interior designers, corporate occupiers, and workplace strategists. The event showcases commercial furniture, acoustics, lighting, and interior fit-out solutions.",
-      "scores": {
-        "buyer": 16,
-        "decision": 18,
-        "network": 15,
-        "intel": 12,
-        "ei": 6
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "Business Design Centre",
-      "reasons": [
-        "Focused specification platform for commercial furniture and corporate interiors",
-        "Direct access to corporate workplace strategists, specifiers, and design directors",
-        "Relevant for Irish commercial furniture and contract textile manufacturers"
-      ],
-      "link": "https://workspaceshow.co.uk",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "london-design-week-2027",
-      "series": "london-design-week",
-      "name": "London Design Week 2027",
-      "dateStart": "2027-03-08",
-      "dateEnd": "2027-03-12",
-      "location": "Design Centre Chelsea Harbour, London",
-      "category": "Event",
-      "sector": "High-End Interior Design, Fabrics, Wallcoverings & Luxury Decor",
-      "desc": "London Design Week takes place across 140+ permanent showrooms and pop-up House Guests at Design Centre Chelsea Harbour. It unveils spring collections in luxury textiles, decorative lighting, furniture, and wallcoverings to interior designers and trade specifiers.",
-      "scores": {
-        "buyer": 20,
-        "decision": 21,
-        "network": 17,
-        "intel": 14,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "Design Centre Chelsea Harbour",
-      "reasons": [
-        "High concentration of top-tier luxury interior specifiers, architects, and designers",
-        "Premier platform for launching premium fabric, rug, lighting, and furniture collections",
-        "Exceptional networking and showroom brand exposure in West London"
-      ],
-      "link": "https://www.dcch.co.uk",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "furniture-component-expo-2027",
-      "series": "furniture-component-expo",
-      "name": "Furniture Component Expo 2027",
-      "dateStart": "2027-03-10",
-      "dateEnd": "2027-03-11",
-      "location": "Telford International Centre, Telford",
-      "category": "Trade Show",
-      "sector": "Furniture Manufacturing, Supply Chain Components & Machinery",
-      "desc": "Organised by the British Furniture Association (BFA), the Furniture Component Expo is a targeted supply chain show for furniture manufacturers. It brings together component suppliers, raw materials, fabrics, hardware, and machinery.",
-      "scores": {
-        "buyer": 17,
-        "decision": 19,
-        "network": 14,
-        "intel": 11,
-        "ei": 6
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "Telford International Centre",
-      "reasons": [
-        "Dedicated B2B platform connecting furniture manufacturers with component suppliers",
-        "Brings together technical specifiers, procurement heads, and factory managers",
-        "Relevant for Irish suppliers of components, raw materials, or specialized textiles for furniture"
-      ],
-      "link": "https://fcexpo.co.uk",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "focus-2027-on-design",
-      "series": "focus-on-design",
-      "name": "Focus/27 on Design",
-      "dateStart": "2027-09-20",
-      "dateEnd": "2027-09-24",
-      "location": "Design Centre Chelsea Harbour, London",
-      "category": "Event",
-      "sector": "High-End Interior Design, Furniture, Lighting & Wallcoverings",
-      "desc": "Focus/27 on Design is Chelsea Harbour's landmark autumn interior design event, launching international autumn/winter collections. It attracts high-end interior designers, architects, and trade buyers across 140+ showrooms and temporary House Guests.",
-      "scores": {
-        "buyer": 19,
-        "decision": 21,
-        "network": 17,
-        "intel": 14,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "Design Centre Chelsea Harbour",
-      "reasons": [
-        "Premier autumn launch platform for high-end interior design and luxury furnishings",
-        "Access to elite UK and international interior designers, specifiers, and design media",
-        "Strong trend intelligence and networking across London's interior design hub"
-      ],
-      "link": "https://www.dcch.co.uk",
-      "detected": "2026-12-02",
+      "link": "https://www.exclusivelyshows.co.uk/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -2827,206 +2738,206 @@
       "dateEnd": "2027-09-22",
       "location": "Telford International Centre, Telford",
       "category": "Trade Show",
-      "sector": "Bedding, Mattresses, Component Suppliers & Bedroom Furniture",
-      "desc": "Organised by the National Bed Federation (NBF), The Bed Show is the UK's premier trade exhibition dedicated to bed manufacturers, mattress brands, and component suppliers. It features the annual NBF Bed Industry Awards and Gala Dinner.",
+      "sector": "Beds, mattresses, bedroom furniture, and component suppliers",
+      "desc": "Organised by the National Bed Federation (NBF), The Bed Show is the UK's flagship trade exhibition dedicated to bed manufacturers, component suppliers, and retail buyers. It hosts the NBF Bed Industry Awards and serves as the benchmark sourcing hub for UK sleep products.",
       "scores": {
-        "buyer": 26,
-        "decision": 22,
-        "network": 18,
+        "buyer": 27,
+        "decision": 23,
+        "network": 19,
         "intel": 12,
         "ei": 8
       },
       "classification": "anchor",
       "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "National Bed Federation",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "National Bed Federation / Telford International Centre",
       "reasons": [
-        "The definitive UK trade exhibition for bed and mattress manufacturers and suppliers",
-        "Incorporates the prestigious NBF Bed Industry Awards and Gala Dinner for high-level networking",
-        "Essential target for Irish bedding manufacturers and component suppliers"
+        "Official trade show of the National Bed Federation",
+        "Unmatched access to UK bed manufacturing decision-makers and retail buyers",
+        "Incorporates the annual NBF Bed Industry Awards gala dinner"
       ],
-      "link": "https://www.bedshow.co.uk",
-      "detected": "2026-12-02",
+      "link": "https://www.bedshow.co.uk/",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "london-design-week-2027",
+      "series": "london-design-week",
+      "name": "London Design Week 2027",
+      "dateStart": "2027-03-08",
+      "dateEnd": "2027-03-12",
+      "location": "Design Centre Chelsea Harbour, London",
+      "category": "Event",
+      "sector": "High-end furniture, luxury textiles, wallcoverings, and interior design accessories",
+      "desc": "London Design Week presents new-season launches across 140+ permanent showrooms and 30+ pop-up House Guests at Design Centre Chelsea Harbour. It serves high-end residential and contract interior designers, architects, and luxury specification buyers.",
+      "scores": {
+        "buyer": 20,
+        "decision": 22,
+        "network": 17,
+        "intel": 14,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Brand Discovery",
+      "source": "Design Centre Chelsea Harbour",
+      "reasons": [
+        "Premier spring showcase for premium UK interior design and specifiers",
+        "Direct access to top interior architects, contract buyers, and high-end studio founders",
+        "Extensive program of design talks and trend reveals"
+      ],
+      "link": "https://www.dcch.co.uk/london-design-week/",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "focus-27-on-design",
+      "series": "focus-on-design",
+      "name": "Focus/27 on Design",
+      "dateStart": "2027-09-20",
+      "dateEnd": "2027-09-24",
+      "location": "Design Centre Chelsea Harbour, London",
+      "category": "Event",
+      "sector": "Luxury furniture, high-end textiles, decorative accessories, and contract interior design",
+      "desc": "Focus/27 on Design is the autumn trade showcase at Design Centre Chelsea Harbour, highlighting new autumn collections from over 600 international design brands across 140+ showrooms. The event features panel discussions, curated pop-ups, and showroom discovery tours.",
+      "scores": {
+        "buyer": 19,
+        "decision": 21,
+        "network": 16,
+        "intel": 14,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "Design Centre Chelsea Harbour",
+      "reasons": [
+        "Key autumn benchmark for luxury interior trends and high-end specifiers",
+        "Excellent venue for high-level interior designer and commercial specifier networking",
+        "Curated talks programme offering deep trend intelligence"
+      ],
+      "link": "https://www.dcch.co.uk/focus/",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "manchester-furniture-show-2027",
+      "series": "manchester-furniture-show",
+      "name": "Manchester Furniture Show 2027",
+      "dateStart": "2027-07-11",
+      "dateEnd": "2027-07-12",
+      "location": "Manchester Central, Manchester",
+      "category": "Trade Show",
+      "sector": "Furniture, upholstery, homewares, and decorative interior accessories",
+      "desc": "Organised by Clarion Events, Manchester Furniture Show is the UK's mid-year furniture trading event, bringing together regional retailers, independent buyers, and interior brands in a focused two-day exhibition.",
+      "scores": {
+        "buyer": 24,
+        "decision": 18,
+        "network": 15,
+        "intel": 10,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "General Sector Search / Manchester",
+      "reasons": [
+        "Major mid-year trade show for homeware, interiors, and furniture retail buyers in Northern England",
+        "Strong presence of UK retail buyers and commercial contract specifiers",
+        "Relevant for Irish homeware and interior design exporters expanding into the UK market"
+      ],
+      "link": "https://thefurnitureshows.com/manchester",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "spring-furniture-and-bed-show-2027",
+      "series": "spring-furniture-and-bed-show",
+      "name": "The Spring Furniture & Bed Show 2027",
+      "dateStart": "2027-05-19",
+      "dateEnd": "2027-05-20",
+      "location": "Telford International Centre, Telford",
+      "category": "Trade Show",
+      "sector": "Furniture, beds, living, dining, and decorative home accessories",
+      "desc": "Organised by Minerva Furniture Group, this focused trade show brings together over 50 leading furniture and bed suppliers with senior retail buyers and independent stockists across two halls at Telford International Centre.",
+      "scores": {
+        "buyer": 22,
+        "decision": 21,
+        "network": 15,
+        "intel": 10,
+        "ei": 7
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "Telford International Centre",
+      "reasons": [
+        "Organised by Minerva, a major UK independent furniture buying group",
+        "Highly targeted format with free lunch/parking creating strong buyer dwell time",
+        "Ideal for placing core ranges directly with independent UK retailers"
+      ],
+      "link": "https://springfurnitureshow.co.uk/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
       "id": "autumn-furniture-show-2027",
       "series": "autumn-furniture-show",
-      "name": "Autumn Furniture Show 2027",
+      "name": "The Autumn Furniture Show 2027",
       "dateStart": "2027-10-20",
       "dateEnd": "2027-10-21",
       "location": "Telford International Centre, Telford",
       "category": "Trade Show",
-      "sector": "Furniture, Upholstery, Beds, Lighting & Soft Furnishings",
-      "desc": "Organised by Minerva Furnishers Guild, the Autumn Furniture Show is a focused two-day trade show displaying UK and global furniture ranges. It caters to independent furniture retailers, buying groups, and department store buyers.",
+      "sector": "Upholstery, dining, cabinet, lighting, decorative accessories, and soft furnishings",
+      "desc": "Hosted by Minerva Furniture Group, the Autumn Furniture Show is an autumn buying platform at Telford International Centre connecting independent furniture retailers and major buying groups with leading UK and international brands.",
       "scores": {
-        "buyer": 22,
-        "decision": 18,
+        "buyer": 21,
+        "decision": 20,
         "network": 15,
         "intel": 10,
         "ei": 7
       },
-      "classification": "strategic",
+      "classification": "niche",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
       "source": "Telford International Centre",
       "reasons": [
-        "Focused autumn buying trade show for UK independent furniture retailers and buying groups",
-        "Displays beds, upholstery, dining, lighting, and soft furnishings in a compact venue format",
-        "Solid commercial opportunity for Irish furniture exporters targeting midlands and independent retail"
+        "Targeted buying event serving Minerva buying group members and independents",
+        "Focuses on mid-to-late season range top-ups and early A/W introductions",
+        "Compact venue layout allowing efficient supplier-buyer introductions"
       ],
-      "link": "https://theautumnfurnitureshow.co.uk",
-      "detected": "2026-12-02",
+      "link": "https://theautumnfurnitureshow.co.uk/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "cew-triffin-retail-finance-webinar-2026",
-      "series": "cew-triffin-retail-finance-webinar",
-      "name": "CEW x Triffin Webinar: The Finance Blueprint for Entering and Growing into Retail",
-      "dateStart": "2026-12-08",
-      "dateEnd": "2026-12-08",
-      "location": "Online / London, United Kingdom",
-      "category": "Event",
-      "sector": "Beauty and personal care brand founders, commercial directors, and finance leaders targeting UK retail expansion",
-      "desc": "Organised by CEW UK in partnership with financial advisory firm Triffin, this virtual session outlines financial modeling, cash flow management, and retail margin structures for beauty brands expanding into UK brick-and-mortar retail.",
-      "scores": {
-        "buyer": 10,
-        "decision": 18,
-        "network": 10,
-        "intel": 12,
-        "ei": 8
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Market Intelligence",
-      "source": "CEW UK",
-      "reasons": [
-        "Direct guidance on UK retail economics and margin expectations for emerging beauty brands",
-        "High density of senior beauty founders and commercial heads attending",
-        "Compact virtual format offering actionable trade intelligence"
-      ],
-      "link": "https://cewuk.co.uk/event/cew-x-triffin-webinar-the-finance-blueprint-for-entering-and-growing-into-retail/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "spatex-2027",
-      "series": "spatex",
-      "name": "SPATEX 2027",
-      "dateStart": "2027-02-02",
-      "dateEnd": "2027-02-04",
-      "location": "Coventry Building Society Arena, Coventry, United Kingdom",
+      "id": "furniture-component-expo-2027",
+      "series": "furniture-component-expo",
+      "name": "Furniture Component Expo 2027",
+      "dateStart": "2027-03-10",
+      "dateEnd": "2027-03-11",
+      "location": "Telford International Centre, Telford",
       "category": "Trade Show",
-      "sector": "Commercial spa operators, wellness retreats, hydrotherapy facilities, and spa equipment buyers",
-      "desc": "SPATEX is the UK's dedicated exhibition for swimming pools, saunas, hydrotherapy, and commercial wellness facilities. It hosts commercial spa buyers, hotel wellness directors, and facility operators sourcing wellness technology and body care equipment.",
+      "sector": "Furniture manufacturing supply chain, components, fabrics, timber, and machinery",
+      "desc": "Organised by the British Furniture Association (BFA), Furniture Component Expo connects furniture manufacturers with component, fabric, and machinery suppliers. It features an Innovation Trail and industry-focused seminar theatre.",
       "scores": {
-        "buyer": 20,
-        "decision": 18,
-        "network": 14,
-        "intel": 10,
-        "ei": 7
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "Coventry Building Society Arena",
-      "reasons": [
-        "Direct access to commercial spa directors and resort wellness buyers in the Midlands",
-        "Highly focused trade buyer profile seeking wellness and hydrotherapy solutions",
-        "Strong sector relevance for Irish spa and wellness equipment exporters"
-      ],
-      "link": "https://www.spatex.co.uk/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "professional-beauty-awards-2027",
-      "series": "professional-beauty-awards",
-      "name": "Professional Beauty Awards 2027",
-      "dateStart": "2027-02-28",
-      "dateEnd": "2027-02-28",
-      "location": "London Hilton on Park Lane, London, United Kingdom",
-      "category": "Awards",
-      "sector": "Salon owners, spa directors, aesthetic clinic leaders, and professional beauty brand executives",
-      "desc": "The longest-running awards scheme in the UK beauty and spa sector, recognizing premier salons, luxury spas, and clinical aesthetic leaders across 15 categories. The black-tie gala brings together decision-makers from across the UK professional beauty trade.",
-      "scores": {
-        "buyer": 26,
+        "buyer": 18,
         "decision": 21,
         "network": 16,
         "intel": 12,
-        "ei": 9
+        "ei": 6
       },
-      "classification": "anchor",
+      "classification": "niche",
       "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "Professional Beauty Group",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "Telford International Centre / BFA",
       "reasons": [
-        "Features a Hosted Buyers Club linking brands directly with salon and spa retail buyers.",
-        "Flagship spring gathering at Olympia London with high trade attendance.",
-        "Strong market expansion entry point for Irish skincare and spa exporters."
+        "B2B supply chain trade show backed by the British Furniture Association",
+        "Direct access to UK furniture factory owners, procurement heads, and production directors",
+        "Highlights raw material, textile, and manufacturing component innovations"
       ],
-      "link": "https://professionalbeauty.co.uk/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "tones-of-beauty-expo-2027",
-      "series": "tones-of-beauty-expo",
-      "name": "Tones of Beauty Expo 2027",
-      "dateStart": "2027-06-30",
-      "dateEnd": "2027-07-01",
-      "location": "ExCeL London, London, United Kingdom",
-      "category": "Trade Show",
-      "sector": "Multicultural cosmetics, texture-focused haircare, inclusive skincare, fragrance, and wellness brands targeting UK retail distribution",
-      "desc": "The UK's dedicated trade exhibition for inclusive and multicultural beauty, connecting global beauty brands with retail buyers, distributors, wholesalers, and e-commerce operators. The event features hosted buyer programmes, live stages, and a dedicated brand discovery zone.",
-      "scores": {
-        "buyer": 25,
-        "decision": 22,
-        "network": 16,
-        "intel": 12,
-        "ei": 9
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Buyer Access",
-      "source": "ExCeL London",
-      "reasons": [
-        "Dedicated hosted buyer and retail sourcing platform at ExCeL London",
-        "High concentration of retail category buyers and beauty distributors seeking diverse brands",
-        "Strong trade relevance for Irish exporters in haircare, skincare, and cosmetics"
-      ],
-      "link": "https://www.tonesofbeautyexpo.com/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "theindustry-beauty-innovators-awards-2027",
-      "series": "theindustry-beauty-innovators-awards",
-      "name": "TheIndustry.beauty Innovators Awards 2027",
-      "dateStart": "2027-07-08",
-      "dateEnd": "2027-07-08",
-      "location": "Nobu Hotel London Portman Square, London, United Kingdom",
-      "category": "Awards",
-      "sector": "Cosmetics, skincare, haircare, and wellness brand founders, trading directors, and retail executives",
-      "desc": "An exclusive awards ceremony recognizing business excellence, brand innovation, sustainable practice, and retail execution across the UK beauty industry. It gathers C-suite beauty leaders, brand founders, and retail buyers for an evening networking reception.",
-      "scores": {
-        "buyer": 8,
-        "decision": 19,
-        "network": 18,
-        "intel": 9,
-        "ei": 4
-      },
-      "classification": "ignore",
-      "confidence": "High",
-      "primaryBenefit": "Networking",
-      "source": "General Search (TheIndustry.beauty)",
-      "reasons": [
-        "Identified during mandatory search for TheIndustry.beauty",
-        "Classified as 'ignore' as single-sector beauty events in London fall outside the Manchester/Glasgow mandate",
-        "Retained for reference due to senior founder and beauty director attendance"
-      ],
-      "link": "https://theindustry.beauty/awards/",
-      "detected": "2026-12-02",
+      "link": "https://fcexpo.co.uk/",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -3035,15 +2946,165 @@
       "name": "Professional Beauty London 2027",
       "dateStart": "2027-10-10",
       "dateEnd": "2027-10-11",
-      "location": "ExCeL London, London, United Kingdom",
+      "location": "ExCeL London, London",
       "category": "Trade Show",
-      "sector": "Professional skincare, spa products, salon equipment, aesthetic devices, nailcare, and beauty technology",
-      "desc": "The UK's premier trade exhibition for beauty, spa, and clinical aesthetics professionals, co-located with Salon International. The show features over 200 exhibiting brands, live education stages, and business roundtables attracting salon owners, spa directors, and beauty buyers.",
+      "sector": "Professional skincare, cosmetics, spa equipment, salon supplies, aesthetic devices",
+      "desc": "The flagship UK trade exhibition for salon, spa, and beauty professionals. It brings together over 18,000 salon owners, spa directors, beauticians, and distributors to discover new product launches, aesthetic technologies, and treatment innovations.",
       "scores": {
         "buyer": 27,
-        "decision": 23,
+        "decision": 22,
         "network": 17,
-        "intel": 12,
+        "intel": 13,
+        "ei": 10
+      },
+      "classification": "anchor",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "ExCeL London",
+      "reasons": [
+        "Flagship UK trade show providing unmatched volume of salon, spa, and beauty retail buyers",
+        "Co-located with Salon International, offering cross-sector exposure for haircare and cosmetics",
+        "Essential annual showcase for Enterprise Ireland clients seeking UK market scale and distribution partners"
+      ],
+      "link": "https://professionalbeauty.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "spatex-2027",
+      "series": "spatex",
+      "name": "SPATEX 2027",
+      "dateStart": "2027-02-02",
+      "dateEnd": "2027-02-04",
+      "location": "Coventry Building Society Arena, Coventry",
+      "category": "Trade Show",
+      "sector": "Spa facilities, wellness suites, hydrotherapy, saunas, water leisure equipment",
+      "desc": "The UK's dedicated water leisure and wellness exhibition showcasing hot tubs, saunas, steam rooms, and spa facility technology. It attracts over 100 international manufacturers, commercial spa operators, hotel wellness directors, and installers.",
+      "scores": {
+        "buyer": 18,
+        "decision": 16,
+        "network": 15,
+        "intel": 11,
+        "ei": 7
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Brand Discovery",
+      "source": "Coventry Building Society Arena",
+      "reasons": [
+        "Highly focused niche venue event for commercial spa and wellness facility decision-makers",
+        "Includes technical workshops and CPD-accredited seminars on wellness trends and energy management",
+        "Relevant for Irish exporters offering spa infrastructure, wellness treatments, and hydrotherapy products"
+      ],
+      "link": "https://www.spatex.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "cew-growth-series-capital-investment-2027",
+      "series": "cew-growth-series",
+      "name": "CEW Growth Series: Capital & Investment 2027",
+      "dateStart": "2027-03-16",
+      "dateEnd": "2027-03-16",
+      "location": "London",
+      "category": "Conference",
+      "sector": "Beauty retail strategy, corporate investment, scaling personal care brands",
+      "desc": "A executive strategy conference hosted by CEW UK focused on beauty sector investment, scaling consumer beauty brands, and navigating UK retail channels. It convenes founders, private equity investors, and retail commercial directors.",
+      "scores": {
+        "buyer": 10,
+        "decision": 21,
+        "network": 16,
+        "intel": 14,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "CEW UK",
+      "reasons": [
+        "High-level market intelligence on UK consumer retail investment and scaling beauty operations",
+        "Brings together senior commercial directors, financial backers, and brand founders",
+        "Direct strategic relevance for Irish exporters preparing for UK market entry and growth capital"
+      ],
+      "link": "https://cewuk.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "cew-beauty-awards-winners-lunch-2027",
+      "series": "cew-beauty-awards-winners-lunch",
+      "name": "CEW Beauty Awards Winners Lunch 2027",
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-18",
+      "location": "The Londoner Hotel, London",
+      "category": "Awards",
+      "sector": "Prestige beauty, mass market cosmetics, personal care, retail",
+      "desc": "The flagship awards luncheon of the UK beauty industry where winners of the CEW Beauty Awards are revealed. Attended by over 500 senior executives, retail heads of buying, brand owners, and national media representatives.",
+      "scores": {
+        "buyer": 14,
+        "decision": 23,
+        "network": 20,
+        "intel": 10,
+        "ei": 8
+      },
+      "classification": "anchor",
+      "confidence": "High",
+      "primaryBenefit": "Networking",
+      "source": "CEW UK",
+      "reasons": [
+        "Unrivalled senior C-suite and buying head density across the UK beauty industry",
+        "Flagship networking platform for building high-level relationships with UK retail powerbrokers",
+        "High media profile and strong validation for award-winning beauty brands"
+      ],
+      "link": "https://cewuk.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "natural-health-trade-summit-manchester-2027",
+      "series": "natural-health-trade-summit",
+      "name": "Natural Health Trade Summit Manchester 2027",
+      "dateStart": "2027-03-14",
+      "dateEnd": "2027-03-14",
+      "location": "Kimpton Clocktower Hotel, Manchester",
+      "category": "Trade Show",
+      "sector": "Natural skincare, organic personal care, wellness, herbal beauty",
+      "desc": "The primary UK trade expo for independent health food stores, natural beauty stockists, and pharmacy buyers in Northern England. Features over 100 exhibitors, roundtable retail sessions, and direct buyer voucher incentive schemes.",
+      "scores": {
+        "buyer": 25,
+        "decision": 19,
+        "network": 16,
+        "intel": 11,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "Target Publishing / Health Stores UK",
+      "reasons": [
+        "Targeted access to independent health store buyers, pharmacy decision-makers, and regional distributors",
+        "Financial buyer incentives (spending vouchers) ensure high buyer engagement on the show floor",
+        "Strong regional foothold in Manchester for Irish clean beauty and wellness brands"
+      ],
+      "link": "https://www.nhtsummit.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "natural-organic-products-europe-2027",
+      "series": "natural-organic-products-europe",
+      "name": "Natural & Organic Products Europe 2027 (NOPEX)",
+      "dateStart": "2027-09-22",
+      "dateEnd": "2027-09-23",
+      "location": "ExCeL London, London",
+      "category": "Trade Show",
+      "sector": "Clean beauty, natural skincare, organic personal care, wellness supplements",
+      "desc": "Europe's leading trade-only exhibition for natural, organic, and sustainable products, incorporating the Natural Beauty & Spa section. Attracts over 10,000 trade buyers including major retail chains, online marketplaces, and independent health stockists.",
+      "scores": {
+        "buyer": 28,
+        "decision": 22,
+        "network": 17,
+        "intel": 13,
         "ei": 9
       },
       "classification": "anchor",
@@ -3051,72 +3112,132 @@
       "primaryBenefit": "Buyer Access",
       "source": "ExCeL London",
       "reasons": [
-        "Flagship UK professional beauty exhibition attracting over 18,000 trade professionals",
-        "High concentration of salon group buyers, spa directors, and international distributors",
-        "Essential commercial platform for Irish skincare, spa, and beauty tech brands"
+        "Unmatched buyer access across UK sustainable beauty retailers, supermarket buyers, and pharmacy chains",
+        "Includes live retail buyer pitching sessions (e.g., Holland & Barrett) and innovation awards",
+        "Essential entry venue for Irish organic, eco-certified, and natural beauty exporters"
       ],
-      "link": "https://professionalbeauty.co.uk/site/PBLondon",
-      "detected": "2026-12-02",
+      "link": "https://www.naturalandorganicfoodshow.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "scs-formulate-2027",
-      "series": "scs-formulate",
-      "name": "SCS Formulate 2027",
-      "dateStart": "2027-11-09",
-      "dateEnd": "2027-11-10",
-      "location": "Coventry Building Society Arena, Coventry, United Kingdom",
+      "id": "london-packaging-week-pcd-2027",
+      "series": "london-packaging-week",
+      "name": "London Packaging Week - PCD London 2027",
+      "dateStart": "2027-09-22",
+      "dateEnd": "2027-09-23",
+      "location": "ExCeL London, London",
       "category": "Trade Show",
-      "sector": "Cosmetic formulators, raw material suppliers, contract manufacturers, packaging specialists, and brand technical directors",
-      "desc": "The UK's largest exhibition and technical conference focused on raw materials, formulation, ingredients, and contract manufacturing for personal care products. Hosted by the Society for Cosmetic Science, it brings together technical directors, formulators, and brand founders.",
-      "scores": {
-        "buyer": 18,
-        "decision": 21,
-        "network": 16,
-        "intel": 15,
-        "ei": 9
-      },
-      "classification": "anchor",
-      "confidence": "High",
-      "primaryBenefit": "Market Intelligence",
-      "source": "Coventry Building Society Arena / Society for Cosmetic Science",
-      "reasons": [
-        "Essential B2B trade show for formulation scientists, technical buyers, and R&D heads.",
-        "Primary venue in the Midlands for sourcing new raw ingredients and manufacturing tech.",
-        "Highly strategic for Irish beauty brands developing proprietary formulations or sourcing UK supply chain partners."
-      ],
-      "link": "https://www.scsformulate.co.uk/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "aesthetics-awards-2027",
-      "series": "aesthetics-awards",
-      "name": "Aesthetics Awards 2027",
-      "dateStart": "2027-03-13",
-      "dateEnd": "2027-03-13",
-      "location": "London (The Great Room, Grosvenor House Hotel)",
-      "category": "Awards",
-      "sector": "Medical aesthetics, clinical skincare, aesthetic devices, cosmeceuticals",
-      "desc": "The longest-standing awards gala in UK medical aesthetics, recognising clinical excellence and product innovation. Brings together over 850 aesthetic clinic founders, medical practitioners, and brand leaders in London.",
+      "sector": "Cosmetics packaging design, primary beauty containers, fragrance packaging, sustainable dispensing",
+      "desc": "The premier UK packaging event featuring PCD (Packaging of Perfumes, Cosmetics & Design). It connects beauty brand owners, product development managers, and packaging buyers with over 200 luxury and beauty primary packaging suppliers.",
       "scores": {
         "buyer": 15,
-        "decision": 23,
-        "network": 19,
-        "intel": 9,
+        "decision": 18,
+        "network": 14,
+        "intel": 15,
+        "ei": 7
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "ExCeL London",
+      "reasons": [
+        "Critical market intelligence on sustainable beauty packaging, EPR compliance, and primary container innovation",
+        "Direct access to supply chain partners and packaging procurement heads from major UK beauty houses",
+        "High value for Irish beauty brands upgrading product presentation for UK retail compliance"
+      ],
+      "link": "https://www.londonpackagingweek.com",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "salon-international-2027",
+      "series": "salon-international",
+      "name": "Salon International 2027",
+      "dateStart": "2027-10-10",
+      "dateEnd": "2027-10-11",
+      "location": "ExCeL London, London",
+      "category": "Trade Show",
+      "sector": "Professional haircare, salon styling tools, scalp health, barbering products",
+      "desc": "The UK's premier hairdressing trade exhibition showcasing professional haircare brands, salon equipment, and styling tools. Co-located with Professional Beauty London, it attracts over 35,000 salon owners, hair stylists, colour technicians, and trade distributors.",
+      "scores": {
+        "buyer": 24,
+        "decision": 20,
+        "network": 16,
+        "intel": 11,
         "ei": 8
       },
       "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Networking",
-      "source": "Grosvenor House",
+      "primaryBenefit": "Buyer Access",
+      "source": "ExCeL London",
       "reasons": [
-        "Unrivalled concentration of UK clinic owners and clinical procurement leaders.",
-        "High-value black-tie networking reception and dinner at Grosvenor House.",
-        "Provides strong credibility for clinical and high-performance skincare brands."
+        "Leading commercial platform for targeting UK salon group owners and professional haircare distributors",
+        "Large visitor volume co-located alongside Professional Beauty London",
+        "Direct export pathway for Irish professional haircare, styling, and scalp treatments"
       ],
-      "link": "https://aestheticsawards.com/",
-      "detected": "2026-12-02",
+      "link": "https://www.hji.co.uk/salon-international",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "professional-beauty-spring-2027",
+      "series": "professional-beauty-spring",
+      "name": "Professional Beauty Spring 2027",
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-03-01",
+      "location": "Olympia London, London",
+      "category": "Trade Show",
+      "sector": "Health & Beauty (salons, spas, professional skincare, wellness)",
+      "desc": "The spring edition of the UK's leading professional beauty show at Olympia London, featuring new beauty product launches, equipment, treatment innovations, and business education for spa and salon operators.",
+      "scores": {
+        "buyer": 22,
+        "decision": 18,
+        "network": 14,
+        "intel": 11,
+        "ei": 8
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Brand Discovery",
+      "source": "Olympia London / Professional Beauty Group",
+      "reasons": [
+        "Direct access to UK salon and spa buyers and clinic owners looking for new product lines",
+        "Strong platform for Irish cosmetics and professional skincare brands to gain UK distribution",
+        "Features live stages and seminars delivering actionable UK market intelligence"
+      ],
+      "link": "https://professionalbeauty.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "copra-awards-lunch-2027",
+      "series": "copra-awards-lunch",
+      "name": "COPRA Awards Lunch 2027",
+      "dateStart": "2027-05-05",
+      "dateEnd": "2027-05-05",
+      "location": "The Savoy Hotel, London",
+      "category": "Awards",
+      "sector": "Health & Beauty (retail, cosmetics, perfumery, skincare)",
+      "desc": "Organised by the Cosmetic & Perfumery Retailers Association, this flagship annual awards lunch gathers top beauty retail buyers, trading directors, and department store heads from across the UK.",
+      "scores": {
+        "buyer": 28,
+        "decision": 24,
+        "network": 19,
+        "intel": 9,
+        "ei": 9
+      },
+      "classification": "anchor",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "COPRA (Cosmetic & Perfumery Retailers Association)",
+      "reasons": [
+        "Unmatched concentration of senior retail beauty buyers from major UK department stores and multiples",
+        "High-level networking opportunities with key commercial decision-makers over a formal lunch",
+        "Essential touchpoint for Irish exporters building premium retail distribution in the UK market"
+      ],
+      "link": "https://www.copra.org.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -3125,59 +3246,28 @@
       "name": "Aesthetic Medicine London 2027",
       "dateStart": "2027-05-07",
       "dateEnd": "2027-05-08",
-      "location": "London (Olympia London)",
+      "location": "Olympia London, London",
       "category": "Trade Show",
-      "sector": "Clinical skincare, medical aesthetics, devices, regenerative cosmetics",
-      "desc": "Leading UK exhibition and clinical education summit for aesthetic practitioners, cosmetic doctors, and clinic managers. Features live clinical demonstrations, regenerative aesthetics stages, and B2B product showcases.",
+      "sector": "Health & Beauty (aesthetic medicine, clinical skincare, spa devices)",
+      "desc": "A targeted B2B trade exhibition at Olympia London for aesthetic practitioners, clinic owners, and medical spa managers exploring clinical skincare and treatment devices.",
       "scores": {
-        "buyer": 22,
+        "buyer": 19,
         "decision": 20,
-        "network": 15,
-        "intel": 13,
-        "ei": 8
+        "network": 13,
+        "intel": 11,
+        "ei": 7
       },
-      "classification": "strategic",
+      "classification": "niche",
       "confidence": "High",
       "primaryBenefit": "Decision Maker Access",
-      "source": "Olympia London",
+      "source": "Olympia London / Professional Beauty Group",
       "reasons": [
-        "Direct trade access to clinic decision-makers purchasing professional skincare and devices.",
-        "CPD-accredited medical education program attracts senior practitioners.",
-        "Strong strategic fit for Irish cosmeceutical and aesthetic skincare brands."
+        "Direct exposure to clinic owners, medical aestheticians, and practice decision-makers",
+        "High relevance for Irish cosmeceutical, advanced skincare, and clinical device exporters",
+        "Targeted educational conference sessions highlighting UK clinical regulation and aesthetic trends"
       ],
-      "link": "https://aestheticmed.co.uk/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "copra-awards-lunch-2027",
-      "series": "copra-awards-lunch",
-      "name": "COPRA Awards Lunch 2027",
-      "dateStart": "2027-05-19",
-      "dateEnd": "2027-05-19",
-      "dateTBC": true,
-      "location": "London (The Savoy Hotel)",
-      "category": "Awards",
-      "sector": "Premium cosmetics, skincare, fragrance, retail buying",
-      "desc": "Annual retail awards lunch hosted by the Cosmetic Toiletry and Perfumery Retailers Association. Attended by premier UK beauty buyers from department stores, specialty chains, and online retail.",
-      "scores": {
-        "buyer": 28,
-        "decision": 24,
-        "network": 19,
-        "intel": 10,
-        "ei": 9
-      },
-      "classification": "anchor",
-      "confidence": "Medium",
-      "primaryBenefit": "Buyer Access",
-      "source": "COPRA",
-      "reasons": [
-        "Unmatched density of senior retail buyers from major UK retail channels.",
-        "Judged and attended directly by retail members making stocking decisions.",
-        "Key annual networking platform for Irish brands seeking UK department store listings."
-      ],
-      "link": "https://www.copra.org/",
-      "detected": "2026-12-02",
+      "link": "https://aestheticmed.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -3186,89 +3276,58 @@
       "name": "Cosmetics Business Innovation Awards 2027",
       "dateStart": "2027-06-10",
       "dateEnd": "2027-06-10",
-      "location": "Virtual / London",
+      "location": "Virtual",
       "category": "Awards",
-      "sector": "Cosmetics supply chain, ingredient formulation, packaging, regulatory, contract manufacturing",
-      "desc": "B2B awards programme celebrating technical advancements across active ingredients, green chemistry, smart packaging, and formulation. Provides anonymised judging feedback from an expert panel of cosmetic scientists and industry executives.",
+      "sector": "Health & Beauty (cosmetic supply chain, active ingredients, packaging)",
+      "desc": "Organised by Cosmetics Business and HPCi Media, these digital awards celebrate technical, scientific, active ingredient, and packaging advancements across the beauty supply chain.",
       "scores": {
-        "buyer": 14,
-        "decision": 18,
-        "network": 10,
+        "buyer": 8,
+        "decision": 12,
+        "network": 6,
         "intel": 14,
-        "ei": 8
-      },
-      "classification": "niche",
-      "confidence": "High",
-      "primaryBenefit": "Market Intelligence",
-      "source": "Cosmetics Business",
-      "reasons": [
-        "Provides direct technical feedback from industry judges on formulation innovation.",
-        "High strategic value for Irish ingredient suppliers, packagers, and contract formulators.",
-        "Extensive B2B editorial coverage across the Cosmetics Business media platform."
-      ],
-      "link": "https://www.cosmeticsbusiness.com/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "scs-annual-conference-2027",
-      "series": "scs-annual-conference",
-      "name": "SCS Annual Conference 2027",
-      "dateStart": "2027-07-07",
-      "dateEnd": "2027-07-08",
-      "location": "Warwickshire (Midlands)",
-      "category": "Conference",
-      "sector": "Cosmetic science, claims validation, formulation research, skin longevity",
-      "desc": "Annual scientific conference organized by the Society for Cosmetic Science focusing on 'The Science of Beauty, Wellbeing & Longevity'. Features podium presentations, claim validation debates, and networking for cosmetic scientists.",
-      "scores": {
-        "buyer": 10,
-        "decision": 17,
-        "network": 15,
-        "intel": 15,
         "ei": 7
       },
-      "classification": "niche",
+      "classification": "monitor",
       "confidence": "High",
       "primaryBenefit": "Market Intelligence",
-      "source": "Society for Cosmetic Science (SCS)",
+      "source": "Cosmetics Business / HPCi Media",
       "reasons": [
-        "High-level market intelligence on scientific formulation and longevity trends.",
-        "Gathers chief technical officers, formulators, and regulatory specialists in the Midlands.",
-        "Valuable for science-backed Irish skincare brands validating product claims."
+        "Provides valuable insights into cutting-edge ingredient, formulation, and packaging trends in the UK beauty sector",
+        "Anonymised judging feedback gives entrants strategic benchmark data against UK market peers",
+        "Virtual format limits live face-to-face buyer networking but offers high market intelligence value"
       ],
-      "link": "https://www.scsannualconference.com/",
-      "detected": "2026-12-02",
+      "link": "https://cosmeticsbusiness.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "beauty-trends-innovations-conference-2027",
-      "series": "beauty-trends-innovations-conference",
-      "name": "Beauty Trends & Innovations Conference 2027",
-      "dateStart": "2027-09-28",
-      "dateEnd": "2027-09-28",
-      "dateTBC": true,
-      "location": "London (Grand Connaught Rooms / One Great George Street)",
-      "category": "Conference",
-      "sector": "Skincare, cosmetics, haircare, wellness, beauty tech, retail strategy",
-      "desc": "Industry summit covering AI beauty technology, product development, ingredient trends, and retail marketing strategies. Features executive speakers from major UK retail chains and global beauty groups.",
+      "id": "tones-of-beauty-expo-2027",
+      "series": "tones-of-beauty-expo",
+      "name": "Tones of Beauty Expo 2027",
+      "dateStart": "2027-06-30",
+      "dateEnd": "2027-07-01",
+      "location": "ExCeL London, London",
+      "category": "Trade Show",
+      "sector": "Health & Beauty (inclusive cosmetics, haircare, skincare, wellness)",
+      "desc": "Europe's leading inclusive beauty trade exhibition connecting international cosmetics, haircare, and skincare brands with UK retail buyers, importers, and salon owners.",
       "scores": {
-        "buyer": 18,
-        "decision": 22,
+        "buyer": 24,
+        "decision": 19,
         "network": 16,
-        "intel": 15,
-        "ei": 9
+        "intel": 12,
+        "ei": 8
       },
       "classification": "strategic",
-      "confidence": "Medium",
-      "primaryBenefit": "Market Intelligence",
-      "source": "Grand Connaught Rooms / Global Insight Conferences",
+      "confidence": "High",
+      "primaryBenefit": "Buyer Access",
+      "source": "Tones of Beauty / BtoB Events",
       "reasons": [
-        "Delivers market intelligence on consumer habits and AI retail integration.",
-        "Attracts innovation directors and heads of retail partnerships from top UK retailers.",
-        "Offers structured networking sessions for establishing commercial brand partnerships."
+        "Dedicated UK Discovery Hub connecting emerging brands directly with retail buyers and distributors",
+        "Focus on diverse skin tones and textured haircare aligns with high-growth UK consumer beauty niches",
+        "Comprehensive CPD-accredited conference agenda with over 120 industry speakers"
       ],
-      "link": "https://beautytrendsconference.com/",
-      "detected": "2026-12-02",
+      "link": "https://www.tonesofbeautyexpo.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -3276,91 +3335,90 @@
       "series": "british-beauty-week",
       "name": "British Beauty Week 2027",
       "dateStart": "2027-10-11",
-      "dateEnd": "2027-10-24",
-      "location": "London & UK Nationwide",
+      "dateEnd": "2027-10-15",
+      "dateTBC": true,
+      "location": "London & Nationwide",
       "category": "Event",
-      "sector": "Beauty industry, consumer retail, policy, sustainability, innovation",
-      "desc": "The British Beauty Council's flagship nationwide event celebrating the economic and cultural impact of beauty. Begins with an executive Industry Day in London convening retail leaders, innovators, and policy makers.",
+      "sector": "Health & Beauty (cosmetics, skincare, haircare, wellness, retail)",
+      "desc": "Organised by the British Beauty Council, this nationwide festival brings together beauty thought leaders, brand founders, and key UK retailers, starting with a central London Industry Day.",
       "scores": {
-        "buyer": 20,
-        "decision": 22,
+        "buyer": 18,
+        "decision": 23,
         "network": 18,
         "intel": 14,
         "ei": 9
       },
-      "classification": "anchor",
+      "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
+      "primaryBenefit": "Decision Maker Access",
       "source": "British Beauty Council",
       "reasons": [
-        "High-profile national initiative backed by UK industry leaders and retail partners.",
-        "Industry Day provides access to senior decision-makers shaping UK retail strategy.",
-        "Excellent brand discovery platform for Irish exporters building UK consumer awareness."
+        "High concentration of beauty industry founders, C-suite executives, and regulatory stakeholders at Industry Day",
+        "Delivers macro insights on UK beauty sector economic impact, sustainability, and consumer trends",
+        "Excellent platform for Irish brands to gain high-level UK PR and strategic brand visibility"
       ],
-      "link": "https://britishbeautycouncil.com/",
-      "detected": "2026-12-02",
+      "link": "https://britishbeautycouncil.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "pure-beauty-awards-2027",
-      "series": "pure-beauty-awards",
-      "name": "Pure Beauty Awards 2027",
-      "dateStart": "2027-10-14",
-      "dateEnd": "2027-10-14",
-      "dateTBC": true,
-      "location": "London (Grosvenor House Hotel)",
-      "category": "Awards",
-      "sector": "Retail cosmetics, skincare, haircare, wellness, beauty packaging",
-      "desc": "Major UK consumer and retail beauty product awards ceremony hosted at Grosvenor House. Attended by over 300 brand founders, press, and retail buyers celebrating product launches across 40+ categories.",
+      "id": "scs-formulate-2027",
+      "series": "scs-formulate",
+      "name": "SCS Formulate 2027",
+      "dateStart": "2027-11-09",
+      "dateEnd": "2027-11-10",
+      "location": "Coventry Building Society Arena, Coventry",
+      "category": "Trade Show",
+      "sector": "Health & Beauty (cosmetic science, ingredients, formulation, contract manufacturing)",
+      "desc": "The UK's premier trade exhibition for cosmetic formulation and personal care ingredients, organised by the Society of Cosmetic Scientists in the Midlands.",
       "scores": {
-        "buyer": 20,
-        "decision": 22,
-        "network": 18,
-        "intel": 11,
-        "ei": 9
-      },
-      "classification": "strategic",
-      "confidence": "Medium",
-      "primaryBenefit": "Brand Discovery",
-      "source": "Grosvenor House / Cosmetics Business",
-      "reasons": [
-        "Flagship London gala dinner creating high trade visibility for winning products.",
-        "High density of UK beauty journalists, brand founders, and retail buyers.",
-        "Key benchmark for Irish consumer beauty brands seeking UK retail endorsement."
-      ],
-      "link": "https://www.cosmeticsbusiness.com/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "copra-ball-2027",
-      "series": "copra-ball",
-      "name": "COPRA Ball 2027",
-      "dateStart": "2027-11-04",
-      "dateEnd": "2027-11-04",
-      "dateTBC": true,
-      "location": "London (Royal Lancaster Hotel)",
-      "category": "Event",
-      "sector": "Beauty retail, premium skincare, cosmetics, fragrance",
-      "desc": "The headline black-tie gala and networking dinner organised by the Cosmetic Toiletry and Perfumery Retailers Association. Unites top UK retail executives, brand owners, and suppliers at Royal Lancaster Hotel.",
-      "scores": {
-        "buyer": 22,
-        "decision": 23,
-        "network": 20,
-        "intel": 8,
+        "buyer": 16,
+        "decision": 21,
+        "network": 15,
+        "intel": 15,
         "ei": 8
       },
       "classification": "strategic",
-      "confidence": "Medium",
-      "primaryBenefit": "Networking",
-      "source": "COPRA / Royal Lancaster Hotel",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "Society for Cosmetic Science (SCS)",
       "reasons": [
-        "High networking density with top UK beauty retail management.",
-        "Held at Royal Lancaster Hotel, offering peer networking ahead of peak trading season.",
-        "Facilitates relationship building with key UK retail directors."
+        "Definitive UK event for formulation technology, raw materials, and cosmetic scientific innovation",
+        "Attracts technical directors, chief chemists, and product development heads from leading UK beauty brands",
+        "Midlands location provides access to the UK's manufacturing and OEM hub for personal care"
       ],
-      "link": "https://www.copra.org/",
-      "detected": "2026-12-02",
+      "link": "https://www.scsformulate.co.uk",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "british-hairdressing-awards-2027",
+      "series": "british-hairdressing-awards",
+      "name": "British Hairdressing Awards 2027",
+      "dateStart": "2027-11-22",
+      "dateEnd": "2027-11-22",
+      "location": "JW Marriott Grosvenor House, London",
+      "category": "Awards",
+      "sector": "Health & Beauty (haircare, professional salon styling)",
+      "desc": "Widely known as the Oscars of the UK hairdressing industry, this black-tie gala at Grosvenor House celebrates top UK salon talent, creative directors, and hair brand leaders.",
+      "scores": {
+        "buyer": 12,
+        "decision": 22,
+        "network": 18,
+        "intel": 8,
+        "ei": 7
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Networking",
+      "source": "Grosvenor House / Hairdressers Journal International",
+      "reasons": [
+        "Prestigious networking event attended by leading UK salon chain owners, creative directors, and distributors",
+        "High density of decision-makers in the professional hair and salon sector",
+        "Strong brand positioning opportunity for Irish professional haircare and styling brands"
+      ],
+      "link": "https://hji.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
@@ -3371,325 +3429,296 @@
       "dateEnd": "2027-09-21",
       "location": "NEC Birmingham, West Midlands",
       "category": "Trade Show",
-      "sector": "Pet food, pet supplies, aquatics, grooming, and retail distribution",
-      "desc": "PATS is the United Kingdom's flagship trade exhibition for the pet and aquatics industry. It brings together over 450 exhibitors with major UK pet retailers, wholesalers, and international buyers to showcase new products and form commercial distribution deals.",
+      "sector": "Pet food, pet accessories, treats, aquatics, and pet care products for retail buyers and distributors.",
+      "desc": "PATS is the UK's definitive B2B trade exhibition for the pet and aquatics sector, bringing together UK and international buyers, independent pet retailers, garden centers, and wholesalers. Irish exporters can pitch directly to retail buying teams and showcase new product launches in the dedicated New Product Showcase.",
       "scores": {
-        "buyer": 29,
-        "decision": 24,
+        "buyer": 30,
+        "decision": 22,
         "network": 18,
-        "intel": 13,
+        "intel": 12,
         "ei": 10
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Buyer Access",
-      "source": "NEC Birmingham / PATS Official",
+      "source": "NEC Birmingham / Official PATS Website",
       "reasons": [
-        "The definitive UK B2B trade event with top supermarket and pet chain buyer attendance",
-        "Direct access to independent pet shop owners, distributors, and national trading directors",
-        "Essential showcase platform for Irish pet food exporters entering the UK retail market"
+        "Flagship UK trade exhibition for pet food, accessories, and pet care with maximum retail buyer density.",
+        "Features dedicated retail buyer networking zones including Coffee & Connect and the PIF Drop-In Clinic.",
+        "Essential annual platform for Irish pet food and supply exporters targeting UK retail listings."
       ],
-      "link": "https://www.patshow.co.uk/",
-      "detected": "2026-12-02",
+      "link": "https://www.patshow.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "crufts-2027",
-      "series": "crufts",
-      "name": "Crufts 2027 & Discover Dogs",
-      "dateStart": "2027-03-04",
-      "dateEnd": "2027-03-07",
+      "id": "beta-international-2027",
+      "series": "beta-international",
+      "name": "BETA International 2027",
+      "dateStart": "2027-09-20",
+      "dateEnd": "2027-09-21",
       "location": "NEC Birmingham, West Midlands",
       "category": "Trade Show",
-      "sector": "Canine care, pet food brands, nutrition, and pet accessories",
-      "desc": "Organised by The Royal Kennel Club, Crufts is the world's largest canine event, featuring extensive trade exhibition halls alongside competition arenas. It offers high brand exposure, product testing, and networking with retail buyers and pet business founders.",
+      "sector": "Equestrian supplies, pet products, country clothing, and outdoor retail stockists.",
+      "desc": "Co-located alongside PATS at the NEC Birmingham, BETA International is the premier UK trade show for equestrian and country lifestyle retail. The combined pass provides Irish pet care exporters access to multi-category country store buyers and specialist rural stockists.",
       "scores": {
-        "buyer": 20,
+        "buyer": 24,
         "decision": 18,
-        "network": 18,
-        "intel": 12,
-        "ei": 8
-      },
-      "classification": "anchor",
-      "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "NEC Birmingham / The Royal Kennel Club",
-      "reasons": [
-        "Unrivalled consumer reach and market visibility in the UK pet sector",
-        "Major trade presence attracting specialist retail buyers, distributors, and brand owners",
-        "Ideal launchpad for Irish dog food and treat brands seeking UK footprint"
-      ],
-      "link": "https://crufts.org.uk/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "london-vet-show-2027",
-      "series": "london-vet-show",
-      "name": "London Vet Show 2027",
-      "dateStart": "2027-11-18",
-      "dateEnd": "2027-11-19",
-      "location": "ExCeL London",
-      "category": "Trade Show",
-      "sector": "Veterinary medicine, therapeutic pet diets, clinical pet nutrition, and animal health",
-      "desc": "Europe's premier veterinary conference and exhibition, bringing over 7,000 veterinary professionals, practice partners, and clinical purchasing leads together. It serves as a prime B2B gateway for clinical, functional, and premium pet food producers.",
-      "scores": {
-        "buyer": 22,
-        "decision": 23,
-        "network": 17,
-        "intel": 14,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "ExCeL London / CloserStill Media",
-      "reasons": [
-        "High concentration of clinical decision-makers and practice group buyers",
-        "Key commercial route for premium, prescription, and functional pet nutrition lines",
-        "Extensive networking opportunities with UK veterinary and health sector leaders"
-      ],
-      "link": "https://london.vetshow.com/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "cat-show-live-london-2027",
-      "series": "cat-show-live-london",
-      "name": "The Cat Show Live London 2027",
-      "dateStart": "2027-05-22",
-      "dateEnd": "2027-05-22",
-      "location": "ExCeL London",
-      "category": "Trade Show",
-      "sector": "Feline nutrition, cat treats, accessories, and feline welfare",
-      "desc": "The inaugural London expansion of the UK's dedicated feline live platform, featuring 100 trade exhibition spaces including a dedicated Retail Avenue for independent retailers, artisans, and pet food innovators.",
-      "scores": {
-        "buyer": 18,
-        "decision": 15,
-        "network": 15,
+        "network": 16,
         "intel": 11,
         "ei": 8
       },
       "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "ExCeL London / Pet Trade Xtra",
+      "primaryBenefit": "Buyer Access",
+      "source": "NEC Birmingham / BETA International Website",
       "reasons": [
-        "Targeted expansion into London focusing on the high-growth cat retail sector",
-        "Dedicated trade exhibition marketplace specifically structured for innovative brands",
-        "Strong direct connection with specialized pet shop stockists and online retailers"
+        "Co-location with PATS enables dual-market outreach across country store and specialized pet retail channels.",
+        "Strong presence of UK wholesalers, regional distributors, and independent store buyers.",
+        "High strategic value for Irish suppliers of dog care, equestrian, and pet lifestyle products."
       ],
-      "link": "https://thecatshowlive.co.uk/",
-      "detected": "2026-12-02",
+      "link": "https://www.beta-int.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "natural-dog-expo-2027",
-      "series": "natural-dog-expo",
-      "name": "Natural Dog Expo & The R'awards 2027",
-      "dateStart": "2027-05-01",
-      "dateEnd": "2027-05-02",
-      "location": "Voco St Johns Hotel, Solihull, West Midlands",
+      "id": "business-of-pets-conference-2027",
+      "series": "business-of-pets-conference",
+      "name": "Business of Pets Conference 2027",
+      "dateStart": "2027-06-16",
+      "dateEnd": "2027-06-17",
+      "location": "Cranfield Management Development Centre, near Milton Keynes",
       "category": "Conference",
-      "sector": "Natural, raw, organic pet food, supplements, and holistic canine health",
-      "desc": "A dedicated UK conference for natural and raw canine nutrition, co-hosting the inaugural Raw Pet Food Industry Awards (The R'awards). It combines expert speaker panels with a vendor exhibition aimed at fresh feeding professionals.",
+      "sector": "Pet industry founders, pet food brand executives, investors, and retail decision-makers.",
+      "desc": "Organised by the Pet Industry Federation (PIF), this two-day conference focuses on strategic growth, economic resilience, and innovation in the UK pet sector. It includes live pitching sessions for the Innovation of the Year award and high-level networking with industry leadership.",
       "scores": {
         "buyer": 14,
-        "decision": 16,
-        "network": 16,
+        "decision": 23,
+        "network": 19,
         "intel": 14,
         "ei": 9
       },
-      "classification": "niche",
+      "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Market Intelligence",
-      "source": "Natural Dog Expo / Pet Industry Federation",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "Pet Industry Federation (PIF)",
       "reasons": [
-        "Focuses on the fastest-growing niche in UK pet nutrition: raw and fresh feeding",
-        "Direct access to raw brand founders, specialist retailers, and regulatory experts",
-        "Co-hosts official sector awards night for focused B2B networking"
+        "Unmatched density of UK pet trade decision-makers, company founders, and commercial leadership.",
+        "High market intelligence content focused on economic trends, supply chain adaptation, and UK retail growth.",
+        "Excellent networking environment for Irish exporters seeking strategic UK distribution partners."
       ],
-      "link": "https://naturaldogexpo.com/",
-      "detected": "2026-12-02",
+      "link": "https://petfederation.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "cat-show-live-birmingham-2027",
-      "series": "cat-show-live-birmingham",
-      "name": "The Cat Show Live Birmingham 2027",
-      "dateStart": "2027-09-11",
-      "dateEnd": "2027-09-11",
+      "id": "crufts-2027",
+      "series": "crufts",
+      "name": "Crufts 2027",
+      "dateStart": "2027-03-04",
+      "dateEnd": "2027-03-07",
       "location": "NEC Birmingham, West Midlands",
       "category": "Event",
-      "sector": "Feline food, treats, litter, and cat products",
-      "desc": "The established Midlands gathering for feline care brands, providing retail booth opportunities, educational stages, and networking with cat-focused retail stockists.",
+      "sector": "Pet food, dog accessories, healthcare products, and direct-to-consumer pet brands.",
+      "desc": "Organised by The Royal Kennel Club, Crufts is the world's largest dog event, combining elite canine competition with expansive commercial trade halls. While primary engagement is B2C, pet food brands and product manufacturers use it for massive brand exposure and meetings with visiting trade stockists.",
       "scores": {
-        "buyer": 15,
+        "buyer": 12,
         "decision": 14,
-        "network": 14,
+        "network": 15,
         "intel": 10,
-        "ei": 7
+        "ei": 8
       },
       "classification": "niche",
       "confidence": "High",
       "primaryBenefit": "Brand Discovery",
-      "source": "NEC Birmingham / The Cat Show Live",
+      "source": "NEC Birmingham / Royal Kennel Club",
       "reasons": [
-        "Targeted regional platform for cat nutrition and accessory manufacturers",
-        "Strong direct consumer validation and independent retailer presence"
+        "Massive UK pet owner traffic for real-time product sampling, consumer feedback, and brand validation.",
+        "Widespread attendance by independent pet shop owners, breeders, and pet service professionals.",
+        "Proven launchpad for establishing consumer demand ahead of pitching to UK retail buyers."
       ],
-      "link": "https://thecatshowlive.co.uk/",
-      "detected": "2026-12-02",
+      "link": "https://www.crufts.org.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
       "id": "uk-pet-food-nutrition-course-2027",
       "series": "uk-pet-food-nutrition-course",
-      "name": "UK Pet Food - Pet Food & Nutrition Course 2027",
+      "name": "UK Pet Food & Nutrition Course for Industry Professionals 2027",
       "dateStart": "2027-02-23",
       "dateEnd": "2027-03-04",
-      "location": "Online (UK Pet Food, London)",
+      "location": "Online / Virtual (UK)",
       "category": "Conference",
-      "sector": "Pet food manufacturing, technical directors, regulatory compliance, and formulation",
-      "desc": "An intensive online industry training course run by UK Pet Food, covering nutrition science, legal compliance, ingredient integrity, and UK packaging and safety standards for commercial pet food producers.",
+      "sector": "Pet food manufacturers, R&D specialists, technical directors, and formulation managers.",
+      "desc": "A comprehensive online training series delivered by UK Pet Food, covering companion animal nutrition, pet food production, applied formulation software, and regulatory standards. It is targeted at technical leads and product developers in the pet food manufacturing sector.",
       "scores": {
-        "buyer": 5,
+        "buyer": 4,
         "decision": 10,
         "network": 8,
         "intel": 15,
-        "ei": 9
+        "ei": 7
       },
       "classification": "monitor",
       "confidence": "High",
       "primaryBenefit": "Market Intelligence",
       "source": "UK Pet Food",
       "reasons": [
-        "Delivers crucial regulatory intelligence on post-Brexit UK pet food standards",
-        "Informs technical formulation and import compliance for Irish exporters"
+        "Direct authoritative insight into UK pet food regulatory compliance, technical formulation, and nutritional standards.",
+        "Highly relevant market intelligence for Irish pet food producers ensuring products meet UK buyer specifications.",
+        "Limited commercial buyer access, making it primarily a technical and intelligence resource."
       ],
-      "link": "https://www.ukpetfood.org/",
-      "detected": "2026-12-02",
+      "link": "https://www.ukpetfood.org",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "retail-destination-live-2027",
-      "series": "retail-destination-live",
-      "name": "Retail Destination Live 2027",
-      "dateStart": "2027-03-03",
-      "dateEnd": "2027-03-03",
-      "location": "Coventry Building Society Arena, Coventry",
+      "id": "pet-pro-expo-2027",
+      "series": "pet-pro-expo",
+      "name": "The Pet Pro Expo 2027",
+      "dateStart": "2027-10-16",
+      "dateEnd": "2027-10-17",
+      "location": "Eastside Rooms, Birmingham, West Midlands",
       "category": "Conference",
-      "sector": "Cross-Sector Retail, Shopping Centre & Destination Management",
-      "desc": "A major annual cross-sector retail summit focusing on town centre regeneration, retail real estate, shopping destination strategy, and physical retail experience.",
+      "sector": "Pet business owners, groomers, trainers, pet care service providers, and independent stockists.",
+      "desc": "A two-day business conference and trade exposition designed for UK pet service providers, independent retailers, and pet care business owners. Features tactical seminar tracks, an exhibition zone, and structured networking for pet industry entrepreneurs.",
       "scores": {
-        "buyer": 10,
-        "decision": 22,
-        "network": 18,
-        "intel": 13,
+        "buyer": 14,
+        "decision": 18,
+        "network": 17,
+        "intel": 11,
         "ei": 7
       },
-      "classification": "strategic",
+      "classification": "niche",
       "confidence": "High",
-      "primaryBenefit": "Decision Maker Access",
-      "source": "General UK Retail Search / Midlands Scope",
+      "primaryBenefit": "Networking",
+      "source": "Eastside Rooms Birmingham / Pet Pro Expo Website",
       "reasons": [
-        "Attracts senior retail property heads, asset managers, and commercial retail leads",
-        "High networking value provided by daytime summit and official networking event",
-        "Delivers strong strategic market intelligence on modern physical retail footprints"
+        "Direct access to hundreds of independent UK pet business founders, salon owners, and regional stockists.",
+        "Strong platform for Irish pet enrichment, grooming, and specialized food brands to seed products into regional services.",
+        "Focused peer networking and practical business growth seminars."
       ],
-      "link": "https://www.retaildestinationlive.com",
-      "detected": "2026-12-02",
+      "link": "https://petproexpo.co.uk",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "retail-technology-show-2027",
-      "series": "retail-technology-show",
-      "name": "Retail Technology Show 2027",
-      "dateStart": "2027-04-21",
-      "dateEnd": "2027-04-22",
-      "location": "ExCeL London, London",
-      "category": "Trade Show",
-      "sector": "Cross-Sector Retail Strategy, Omnichannel & Ecommerce",
-      "desc": "The flagship UK cross-sector retail trade event bringing together over 15,000 retail decision-makers, commercial directors, and tech innovators driving modern retail growth.",
+      "id": "theindustry-beauty-leaders-breakfast-feb-2027",
+      "series": "theindustry-beauty-leaders-breakfast",
+      "name": "TheIndustry.beauty Leaders Breakfast (February 2027)",
+      "dateStart": "2027-02-04",
+      "dateEnd": "2027-02-04",
+      "location": "London",
+      "category": "Event",
+      "sector": "Health & Beauty Retailers, Founders & E-commerce Executives",
+      "desc": "An exclusive morning briefing and networking session hosted by TheIndustry.beauty focused on value-added fulfillment, brand equity, and growth strategies for UK beauty leaders.",
       "scores": {
-        "buyer": 25,
+        "buyer": 10,
+        "decision": 21,
+        "network": 18,
+        "intel": 11,
+        "ei": 6
+      },
+      "classification": "niche",
+      "confidence": "High",
+      "primaryBenefit": "Decision Maker Access",
+      "source": "TheIndustry.beauty",
+      "reasons": [
+        "Highly focused, senior-level briefing for beauty brand founders and commercial executives",
+        "High-quality networking setting over breakfast with low noise floor",
+        "Provides actionable market and operational intelligence for scaling beauty brands"
+      ],
+      "link": "https://theindustry.beauty/events",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "retail-week-live-2027",
+      "series": "retail-week-live",
+      "name": "Retail Week LIVE 2027",
+      "dateStart": "2027-03-18",
+      "dateEnd": "2027-03-18",
+      "location": "Convene 155 Bishopsgate, London",
+      "category": "Conference",
+      "sector": "Cross-sector Retail (Fashion, Home, Grocery, E-commerce, Tech)",
+      "desc": "The UK's premier cross-sector retail leadership conference bringing together over 700 CEOs, commercial directors, and buying heads to discuss consumer trends, AI, and retail strategy.",
+      "scores": {
+        "buyer": 20,
         "decision": 24,
         "network": 18,
         "intel": 15,
-        "ei": 9
+        "ei": 8
       },
       "classification": "anchor",
       "confidence": "High",
       "primaryBenefit": "Decision Maker Access",
-      "source": "Hyve Group / Cross-Sector Retail Search",
+      "source": "Retail Week / General Search",
       "reasons": [
-        "Flagship gathering for senior UK retail executives, founders, and commercial leads",
-        "Provides top-tier market intelligence across supply chain, ecommerce, and in-store operations",
-        "Crucial strategic touchpoint for Irish consumer retail businesses scaling UK partnerships"
+        "Premier cross-sector retail summit with 700+ C-suite executives and senior buying leads",
+        "Exceptional market intelligence on UK consumer retail trends and digital transformation",
+        "High networking potential for Irish client companies seeking retail partnerships"
       ],
-      "link": "https://www.retailtechnologyshow.com",
-      "detected": "2026-12-02",
+      "link": "https://live.retail-week.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     },
     {
-      "id": "manchester-furniture-show-2027",
-      "series": "manchester-furniture-show",
-      "name": "Manchester Furniture Show 2027",
-      "dateStart": "2027-07-04",
-      "dateEnd": "2027-07-05",
-      "dateTBC": true,
-      "location": "Manchester Central Convention Complex, Manchester",
-      "category": "Trade Show",
-      "sector": "Furniture, Homeware & Interior Design",
-      "desc": "A key summer trade show connecting UK homeware and furniture suppliers with independent retailers, contract buyers, and interior specifiers across the North of England.",
-      "scores": {
-        "buyer": 23,
-        "decision": 18,
-        "network": 15,
-        "intel": 10,
-        "ei": 8
-      },
-      "classification": "strategic",
-      "confidence": "Medium",
-      "primaryBenefit": "Buyer Access",
-      "source": "Manchester Central Convention Complex / Clarion Events",
-      "reasons": [
-        "Core regional B2B exhibition for furniture, lighting, and interior homeware buyers",
-        "Strong access to independent stockists and retail buying groups in Northern UK",
-        "Complements winter sourcing shows for Irish homeware exporters"
-      ],
-      "link": "https://www.thewholesaler.co.uk/trade-shows/manchester-furniture-show-2027/",
-      "detected": "2026-12-02",
-      "newDiscovery": true
-    },
-    {
-      "id": "london-design-festival-v-and-a-2027",
-      "series": "london-design-festival-v-and-a",
-      "name": "London Design Festival 2027 (V&A Hub)",
-      "dateStart": "2027-09-18",
-      "dateEnd": "2027-09-26",
-      "location": "V&A South Kensington, London",
-      "category": "Event",
-      "sector": "Cross-Sector Retail, Homeware, Gift & Design",
-      "desc": "The 25th anniversary edition of London Design Festival uses V&A South Kensington as its official central hub, hosting global design installations, brand launches, and the Global Design Forum.",
+      "id": "theindustry-beauty-innovators-awards-2027",
+      "series": "theindustry-beauty-innovators-awards",
+      "name": "TheIndustry.beauty Innovators Awards 2027",
+      "dateStart": "2027-07-08",
+      "dateEnd": "2027-07-08",
+      "location": "Nobu Hotel London Portman Square, London",
+      "category": "Awards",
+      "sector": "Health & Beauty Brands, Retailers & Agencies",
+      "desc": "An evening awards ceremony and high-level networking gala celebrating outstanding innovation across UK beauty and wellness retail, attended by brand founders, retail buyers, and executives.",
       "scores": {
         "buyer": 12,
-        "decision": 20,
-        "network": 17,
-        "intel": 14,
-        "ei": 8
+        "decision": 22,
+        "network": 18,
+        "intel": 9,
+        "ei": 7
       },
       "classification": "strategic",
       "confidence": "High",
-      "primaryBenefit": "Brand Discovery",
-      "source": "V&A South Kensington / London Design Festival Search",
+      "primaryBenefit": "Networking",
+      "source": "TheIndustry.beauty",
       "reasons": [
-        "Premier international event for high-end gift, craft, and homeware retail positioning",
-        "Direct engagement with retail curators, design directors, and luxury brand leaders",
-        "Global Design Forum provides essential intelligence on creative consumer trends"
+        "Gathers senior beauty brand founders, retail decision-makers, and beauty buyers",
+        "High networking density in an intimate, high-profile awards format",
+        "Valuable benchmarking and relationship-building for Irish beauty exporters"
       ],
-      "link": "https://www.londondesignfestival.com",
-      "detected": "2026-12-02",
+      "link": "https://theindustry.beauty/awards",
+      "detected": "2027-01-01",
+      "newDiscovery": true
+    },
+    {
+      "id": "london-design-festival-2027",
+      "series": "london-design-festival",
+      "name": "London Design Festival 2027 (V&A South Kensington)",
+      "dateStart": "2027-09-18",
+      "dateEnd": "2027-09-26",
+      "location": "V&A South Kensington & Citywide Design Districts, London",
+      "category": "Event",
+      "sector": "Design, Craft, Homeware & Creative Retail",
+      "desc": "Celebrating its 25th anniversary, London Design Festival uses V&A South Kensington as its central hub for installations, Global Design Forum talks, and trade showcases spanning home decor, craft, and design.",
+      "scores": {
+        "buyer": 16,
+        "decision": 17,
+        "network": 17,
+        "intel": 14,
+        "ei": 7
+      },
+      "classification": "strategic",
+      "confidence": "High",
+      "primaryBenefit": "Market Intelligence",
+      "source": "V&A South Kensington / London Design Festival",
+      "reasons": [
+        "Flagship global design platform attracting international design leaders and retail buyers",
+        "V&A hub hosts Global Design Forum offering premier trend and market intelligence",
+        "Strong positioning opportunity for high-end Irish design and homeware brands"
+      ],
+      "link": "https://londondesignfestival.com",
+      "detected": "2027-01-01",
       "newDiscovery": true
     }
   ]
